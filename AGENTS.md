@@ -15,6 +15,7 @@ You are **not** locked to the initial folder layout or source lists. Read [`05-m
 - Splitting, merging, renaming, retiring, or creating docs/folders when the current scaffold stops fitting reality (update `README.md` map and log in `05-meta/evolution-log.md`).
 - Improving scripts, scoring weights, filters, and `config/weekly-policy.json` skill vocabulary when telemetry shows false positives/negatives.
 - Putting copy-paste-ready tasks in `05-meta/todo.md` whenever an improvement requires the human to act outside Git (e.g., updating Antigravity Cloud Automation UI prompts/schedules, secrets, or plugins).
+- Updating the automations themselves: edit the single source of truth in `05-meta/automations/<id>.md`, bump `version` by `+1`, leave `deployed_version` unchanged, and mirror the update in `05-meta/todo.md`. (`audit_staleness.py` flags the drift automatically.)
 
 ## Protected Invariants (Do Not Break)
 1. **Replace or refine — don't hoard.** Flag soft obsolescence (*"not officially dead, just fading"*) as well as hard EOL.

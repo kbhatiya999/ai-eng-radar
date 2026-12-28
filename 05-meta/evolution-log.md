@@ -20,3 +20,10 @@ last_reviewed: "2026-12-28"
   4. Tightened `scripts/fetch_jobs.py` region filtering (dropped Germany/France-only roles from India/Global-Remote matches) and capped top brief roles at 2 per company.
   5. Updated `AGENTS.md` to explicitly authorize PR-based repo reorganization, source curation, and script evolution.
 - **How to evaluate next run:** Check `source_stats` in `data/jobs_snapshot.json` — decide whether to drop `Arbeitnow` and add 3–5 active India AI product companies' public ATS boards. Check if `mlabonne/llm-course` deserves removal.
+
+## 2026-12-28 — v2.1: Versioned Automation Specs & Automatic Drift Detection
+- **Problem diagnosed:** Duplicating prompts inside prose docs makes it ambiguous what is actually deployed in Antigravity Web vs. updated in Git.
+- **Changes made:**
+  1. Created `05-meta/automations/weekly-radar.md` and `05-meta/automations/monthly-prune.md` as single-source specs with `version` and `deployed_version` frontmatter.
+  2. Added automatic drift check (`version > deployed_version`) to `scripts/audit_staleness.py` so pending human UI updates always show up in `data/staleness_report.md` and `README.md` metrics.
+  3. Slimmed `05-meta/automation-prompts.md` to an index pointing straight to those files (zero duplication).

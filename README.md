@@ -20,7 +20,7 @@ So I built this repo to force a different system on myself:
 ---
 
 <!-- RADAR:START -->
-**Last Updated:** `2026-12-28` (W53) · **Staleness Flags:** `0` · **Matched Roles:** `13`
+**Last Updated:** `2026-12-28` (W53) · **Staleness Flags:** `2` · **Matched Roles:** `13`
 
 ### This Week's Focus (Capped)
 
@@ -63,7 +63,8 @@ So I built this repo to force a different system on myself:
 | [05-meta/source-ledger.md](./05-meta/source-ledger.md) | Memory of kept, watched, and dropped sources across stateless runs |
 | [05-meta/evolution-log.md](./05-meta/evolution-log.md) | Log of how the repo improves its own structure, sources, and scripts |
 | [05-meta/todo.md](./05-meta/todo.md) | Action items that require your hands outside Git (UI prompts/schedules/secrets) |
-| [05-meta/automation-prompts.md](./05-meta/automation-prompts.md) | Copy-paste prompts for Antigravity Web Cloud Automations |
+| [05-meta/automations/](./05-meta/automations/) | **Versioned source of truth** for Antigravity Cloud Automations (`version` vs `deployed_version` drift tracked automatically) |
+| [05-meta/automation-prompts.md](./05-meta/automation-prompts.md) | Index & sync guide for `05-meta/automations/` |
 | [config/weekly-policy.json](./config/weekly-policy.json) | Hard caps, TTL rules, job scoring weights, and promotion gate |
 | [AGENTS.md](./AGENTS.md) | Self-improving agent contract + protected invariants |
 

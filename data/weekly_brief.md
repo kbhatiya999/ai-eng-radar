@@ -36,4 +36,4 @@ Pick one small feature. List numbered requirements, explicit out-of-scope items,
 | **Stretch** | 59 | [Forward Deployed Engineer (FDE) ](https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002) | Databricks | Remote - India |
 
 ---
-Staleness audit: **0** item(s) flagged · Full diff: [04-radar/upstream-diff.md](https://github.com/kbhatiya999/ai-eng-radar/blob/main/04-radar/upstream-diff.md)
+Staleness audit: **2** item(s) flagged · Full diff: [04-radar/upstream-diff.md](https://github.com/kbhatiya999/ai-eng-radar/blob/main/04-radar/upstream-diff.md)

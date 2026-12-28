@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-28T23:50:34.840306Z",
-  "total_issues": 0,
+  "generated_at": "2026-12-28T23:51:47.388803Z",
+  "total_issues": 2,
   "overdue_docs": [],
   "missing_frontmatter": [],
-  "deprecated_hits": []
+  "deprecated_hits": [],
+  "automation_drift": [
+    {
+      "id": "monthly-prune",
+      "file": "05-meta/automations/monthly-prune.md",
+      "version": 1,
+      "deployed_version": 0,
+      "status": "ACTIVE",
+      "schedule": "1st of every month at 15:00 IST"
+    },
+    {
+      "id": "weekly-radar",
+      "file": "05-meta/automations/weekly-radar.md",
+      "version": 1,
+      "deployed_version": 0,
+      "status": "ACTIVE",
+      "schedule": "Every Sunday at 16:00 IST"
+    }
+  ]
 }

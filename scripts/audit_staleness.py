@@ -82,13 +82,39 @@ def main() -> int:
                             }
                         )
 
-    total_issues = len(overdue_docs) + len(missing_fm) + len(dep_hits)
+    # Check versioned Cloud Automation specs for drift against what is deployed in Antigravity Web UI.
+    automation_drift: list[dict[str, Any]] = []
+    auto_dir = ROOT / "05-meta" / "automations"
+    if auto_dir.exists():
+        for md in sorted(auto_dir.glob("*.md")):
+            rel = md.relative_to(ROOT).as_posix()
+            meta, _ = parse_frontmatter(md.read_text(encoding="utf-8"))
+            try:
+                ver = int(meta.get("version", 0))
+                dep = int(meta.get("deployed_version", 0))
+            except (ValueError, TypeError):
+                missing_fm.append(rel)
+                continue
+            if ver > dep:
+                automation_drift.append(
+                    {
+                        "id": meta.get("id", md.stem),
+                        "file": rel,
+                        "version": ver,
+                        "deployed_version": dep,
+                        "status": meta.get("status", "ACTIVE"),
+                        "schedule": meta.get("schedule", ""),
+                    }
+                )
+
+    total_issues = len(overdue_docs) + len(missing_fm) + len(dep_hits) + len(automation_drift)
     summary = {
         "generated_at": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
         "total_issues": total_issues,
         "overdue_docs": overdue_docs,
         "missing_frontmatter": missing_fm,
         "deprecated_hits": dep_hits,
+        "automation_drift": automation_drift,
     }
 
     lines = [
@@ -97,6 +123,20 @@ def main() -> int:
         f"> Generated on `{summary['generated_at']}` — **{total_issues}** item(s) need attention.",
         "",
     ]
+
+    if automation_drift:
+        lines += [
+            "## Automation Drift (Human Action Needed in Antigravity Web)",
+            "",
+            "| Automation | File | Git Version | Deployed | Status | Schedule |",
+            "| :--- | :--- | :---: | :---: | :--- | :--- |",
+        ]
+        for ad in automation_drift:
+            lines.append(
+                f"| `{ad['id']}` | `{ad['file']}` | `v{ad['version']}` | `v{ad['deployed_version']}` | "
+                f"{ad['status']} | {ad['schedule']} |"
+            )
+        lines.append("")
 
     if overdue_docs:
         lines += ["## Overdue Documents (Past TTL)", ""]
@@ -119,13 +159,13 @@ def main() -> int:
         lines.append("")
 
     if total_issues == 0:
-        lines.append("All active playbook docs are within TTL and contain zero tracked deprecated references.")
+        lines.append("All active playbook docs are within TTL, zero tracked deprecated references, and all automation specs are in sync.")
         lines.append("")
 
     REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
     REPORT_PATH.write_text("\n".join(lines), encoding="utf-8")
     SUMMARY_PATH.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
-    print(f"Audit complete: {total_issues} issue(s) found.")
+    print(f"Audit complete: {total_issues} issue(s) found ({len(automation_drift)} automation drift).")
     return 0
 
 
