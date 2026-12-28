@@ -21,9 +21,9 @@ SOURCES_PATH = ROOT / "04-radar" / "sources.yaml"
 REPORT_PATH = ROOT / "data" / "staleness_report.md"
 SUMMARY_PATH = ROOT / "data" / "staleness_summary.json"
 
-SCAN_DIRS = ("01-baseline", "02-swaps", "03-jobs", "04-radar")
-# These folders intentionally explain deprecated patterns so we skip them for pattern hits.
-DEPRECATION_SKIP_DIRS = ("02-swaps", "04-radar")
+SCAN_DIRS = ("01-baseline", "02-swaps", "03-jobs", "04-radar", "05-meta")
+# These folders intentionally explain deprecated/dropped patterns so we skip them for pattern hits.
+DEPRECATION_SKIP_DIRS = ("02-swaps", "04-radar", "05-meta")
 
 
 def parse_frontmatter(text: str) -> tuple[dict[str, Any], str]:

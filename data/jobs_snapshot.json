@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:24:43.225044Z",
+  "generated_at": "2026-12-28T23:50:19.644944Z",
   "raw_count": 1874,
   "matched_jobs": [
     {
@@ -316,5 +316,49 @@
       "guardrails",
       1
     ]
+  ],
+  "source_stats": [
+    {
+      "source": "Himalayas",
+      "raw_count": 20,
+      "matched_count": 0,
+      "error": null
+    },
+    {
+      "source": "Remotive",
+      "raw_count": 10,
+      "matched_count": 0,
+      "error": null
+    },
+    {
+      "source": "Arbeitnow",
+      "raw_count": 300,
+      "matched_count": 0,
+      "error": null
+    },
+    {
+      "source": "Greenhouse:Anthropic",
+      "raw_count": 738,
+      "matched_count": 5,
+      "error": null
+    },
+    {
+      "source": "Greenhouse:Databricks",
+      "raw_count": 701,
+      "matched_count": 8,
+      "error": null
+    },
+    {
+      "source": "Greenhouse:Vercel",
+      "raw_count": 81,
+      "matched_count": 0,
+      "error": null
+    },
+    {
+      "source": "Greenhouse:Razorpay",
+      "raw_count": 24,
+      "matched_count": 0,
+      "error": null
+    }
   ]
 }

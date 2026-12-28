@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:24:04.251437Z",
+  "generated_at": "2026-12-28T23:50:19.902405Z",
   "repos": [
     {
       "repo": "modelcontextprotocol/modelcontextprotocol",
@@ -10,7 +10,7 @@
       "ok": true,
       "stars": 10034,
       "archived": false,
-      "pushed_at": "2026-12-28T22:32:42Z",
+      "pushed_at": "2026-12-28T23:45:55Z",
       "description": "Specification and\u00a0documentation for the Model Context Protocol",
       "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
       "latest_release": {
@@ -152,8 +152,7 @@
       "archived": false,
       "pushed_at": "2026-09-10T18:46:16Z",
       "description": "AGENTS.md \u2014 a simple, open format for guiding coding agents",
-      "url": "https://github.com/agentsmd/agents.md",
-      "release_error": "HTTP 403"
+      "url": "https://github.com/agentsmd/agents.md"
     },
     {
       "repo": "anthropics/claude-agent-sdk-python",
@@ -186,8 +185,7 @@
       "archived": false,
       "pushed_at": "2026-12-22T18:36:35Z",
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
-      "url": "https://github.com/anthropics/claude-cookbooks",
-      "release_error": "HTTP 403"
+      "url": "https://github.com/anthropics/claude-cookbooks"
     },
     {
       "repo": "anthropics/claude-code",
@@ -196,7 +194,7 @@
       "lens": "modern-dev",
       "why": "Claude Code CLI releases & workflow changes",
       "ok": true,
-      "stars": 160816,
+      "stars": 160818,
       "archived": false,
       "pushed_at": "2026-12-28T18:44:18Z",
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
@@ -218,7 +216,7 @@
       "ok": true,
       "stars": 31638,
       "archived": false,
-      "pushed_at": "2026-12-28T07:02:36Z",
+      "pushed_at": "2026-12-28T23:37:34Z",
       "description": "A lightweight, powerful framework for multi-agent workflows",
       "url": "https://github.com/openai/openai-agents-python",
       "latest_release": {
@@ -240,8 +238,7 @@
       "archived": false,
       "pushed_at": "2026-12-28T21:08:57Z",
       "description": "Examples and guides for using the OpenAI API",
-      "url": "https://github.com/openai/openai-cookbook",
-      "release_error": "HTTP 403"
+      "url": "https://github.com/openai/openai-cookbook"
     },
     {
       "repo": "openai/codex",
@@ -250,7 +247,7 @@
       "lens": "modern-dev",
       "why": "OpenAI Codex CLI releases & harness patterns",
       "ok": true,
-      "stars": 140435,
+      "stars": 140437,
       "archived": false,
       "pushed_at": "2026-12-28T18:09:12Z",
       "description": "Coding agent that runs in your terminal",
@@ -310,7 +307,7 @@
       "lens": "ai-engineer",
       "why": "Official Gemini API recipes and examples",
       "ok": true,
-      "stars": 18345,
+      "stars": 18346,
       "archived": false,
       "pushed_at": "2026-12-25T14:10:08Z",
       "description": "Examples and guides for using the Gemini API",
@@ -324,7 +321,7 @@
       "lens": "modern-dev",
       "why": "Gemini CLI coding agent releases",
       "ok": true,
-      "stars": 110360,
+      "stars": 110361,
       "archived": false,
       "pushed_at": "2026-12-28T00:42:32Z",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
@@ -344,7 +341,7 @@
       "lens": "modern-dev",
       "why": "GitHub Spec Kit for spec-driven development with coding agents",
       "ok": true,
-      "stars": 157398,
+      "stars": 157402,
       "archived": false,
       "pushed_at": "2026-12-24T21:53:14Z",
       "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
@@ -364,9 +361,9 @@
       "lens": "ai-engineer",
       "why": "Open-source LLM tracing, evals, and prompt management on OpenTelemetry",
       "ok": true,
-      "stars": 39155,
+      "stars": 39156,
       "archived": false,
-      "pushed_at": "2026-12-28T23:18:14Z",
+      "pushed_at": "2026-12-28T23:35:07Z",
       "description": "\ud83e\udea2 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
       "url": "https://github.com/langfuse/langfuse",
       "latest_release": {
@@ -404,7 +401,7 @@
       "lens": "ai-engineer",
       "why": "Stateful graph orchestration reference (learn concepts before framework lock-in)",
       "ok": true,
-      "stars": 46924,
+      "stars": 46925,
       "archived": false,
       "pushed_at": "2026-12-28T19:02:29Z",
       "description": "Build resilient agents.",
@@ -424,7 +421,7 @@
       "lens": "ai-engineer",
       "why": "Actively maintained first-principles AI engineering curriculum",
       "ok": true,
-      "stars": 84514,
+      "stars": 84516,
       "archived": false,
       "pushed_at": "2026-12-28T16:10:39Z",
       "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
@@ -444,7 +441,7 @@
       "lens": "ai-engineer",
       "why": "Popular LLM engineering reference (watch push recency for staleness)",
       "ok": true,
-      "stars": 86033,
+      "stars": 86034,
       "archived": false,
       "pushed_at": "2026-02-05T13:09:26Z",
       "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
@@ -598,9 +595,84 @@
       "published_at": "2026-12-26T00:00:00+00:00"
     }
   ],
+  "feed_stats": [
+    {
+      "source": "Model Context Protocol Blog",
+      "tier": 1,
+      "url": "https://blog.modelcontextprotocol.io/index.xml",
+      "item_count": 1,
+      "error": null
+    },
+    {
+      "source": "OpenAI News",
+      "tier": 1,
+      "url": "https://openai.com/news/rss.xml",
+      "item_count": 5,
+      "error": null
+    },
+    {
+      "source": "Google Developers Blog",
+      "tier": 1,
+      "url": "https://developers.googleblog.com/rss/",
+      "item_count": 5,
+      "error": null
+    },
+    {
+      "source": "Simon Willison",
+      "tier": 2,
+      "url": "https://simonwillison.net/atom/everything/",
+      "item_count": 5,
+      "error": null
+    },
+    {
+      "source": "Hamel Husain",
+      "tier": 2,
+      "url": "https://hamel.dev/index.xml",
+      "item_count": 1,
+      "error": null
+    },
+    {
+      "source": "Eugene Yan",
+      "tier": 2,
+      "url": "https://eugeneyan.com/rss/",
+      "item_count": 1,
+      "error": null
+    },
+    {
+      "source": "Chip Huyen",
+      "tier": 2,
+      "url": "https://huyenchip.com/feed.xml",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "source": "Lilian Weng",
+      "tier": 2,
+      "url": "https://lilianweng.github.io/index.xml",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "source": "Addy Osmani",
+      "tier": 2,
+      "url": "https://addyosmani.com/rss.xml",
+      "item_count": 0,
+      "error": null
+    }
+  ],
   "diffs": {
     "newly_archived": [],
     "new_releases": [],
-    "star_deltas": {}
+    "star_deltas": {
+      "anthropics/claude-code": 2,
+      "openai/codex": 2,
+      "google-gemini/cookbook": 1,
+      "google-gemini/gemini-cli": 1,
+      "github/spec-kit": 4,
+      "langfuse/langfuse": 1,
+      "langchain-ai/langgraph": 1,
+      "rohitg00/ai-engineering-from-scratch": 2,
+      "mlabonne/llm-course": 1
+    }
   }
 }

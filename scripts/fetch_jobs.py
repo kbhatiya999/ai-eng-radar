@@ -272,6 +272,19 @@ def render_signals_md(snapshot: dict[str, Any], max_jobs: int) -> str:
     else:
         lines.append("_No high-fit India/Remote-Global roles found in this snapshot. Check criteria or add more boards in `03-jobs/sources.yaml`._")
     lines.append("")
+
+    source_stats = snapshot.get("source_stats", [])
+    if source_stats:
+        lines += [
+            "## Source Signal Yield (For Self-Improving Curation)",
+            "",
+            "| Source | Raw Postings | Matched Roles | Status |",
+            "| :--- | ---: | ---: | :--- |",
+        ]
+        for st in sorted(source_stats, key=lambda x: (-x["matched_count"], -x["raw_count"])):
+            status = f"Error: {st['error'][:40]}" if st.get("error") else ("LOW YIELD" if st["matched_count"] == 0 else "OK")
+            lines.append(f"| `{st['source']}` | {st['raw_count']} | {st['matched_count']} | {status} |")
+        lines.append("")
     return "\n".join(lines)
 
 
@@ -281,7 +294,10 @@ def main() -> int:
     max_jobs = int(policy["weekly_caps"].get("max_jobs", 5))
 
     raw_jobs: list[dict[str, Any]] = []
+    source_stats_map: dict[str, dict[str, Any]] = {}
+
     for api in sources.get("public_apis", []):
+        sname = api["name"]
         try:
             t = api["type"]
             if t == "himalayas":
@@ -292,18 +308,23 @@ def main() -> int:
                 batch = fetch_arbeitnow(api["url"])
             else:
                 batch = []
-            print(f"  {api['name']}: {len(batch)} postings")
+            print(f"  {sname}: {len(batch)} postings")
             raw_jobs.extend(batch)
+            source_stats_map[sname] = {"source": sname, "raw_count": len(batch), "matched_count": 0, "error": None}
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError) as exc:
-            print(f"[warn] job API failed {api['name']}: {exc}", file=sys.stderr)
+            print(f"[warn] job API failed {sname}: {exc}", file=sys.stderr)
+            source_stats_map[sname] = {"source": sname, "raw_count": 0, "matched_count": 0, "error": str(exc)}
 
     for gh in sources.get("greenhouse_boards", []):
+        sname = f"Greenhouse:{gh['name']}"
         try:
             batch = fetch_greenhouse(gh["name"], gh["board"])
-            print(f"  Greenhouse:{gh['name']}: {len(batch)} postings")
+            print(f"  {sname}: {len(batch)} postings")
             raw_jobs.extend(batch)
+            source_stats_map[sname] = {"source": sname, "raw_count": len(batch), "matched_count": 0, "error": None}
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError) as exc:
-            print(f"[warn] greenhouse failed {gh['name']}: {exc}", file=sys.stderr)
+            print(f"[warn] greenhouse failed {sname}: {exc}", file=sys.stderr)
+            source_stats_map[sname] = {"source": sname, "raw_count": 0, "matched_count": 0, "error": str(exc)}
 
     seen_urls: set[str] = set()
     scored: list[dict[str, Any]] = []
@@ -314,6 +335,8 @@ def main() -> int:
         if result:
             seen_urls.add(job["url"])
             scored.append(result)
+            if result["source"] in source_stats_map:
+                source_stats_map[result["source"]]["matched_count"] += 1
 
     scored.sort(key=lambda j: j["score"], reverse=True)
     skill_counter: Counter[str] = Counter()
@@ -326,6 +349,7 @@ def main() -> int:
         "raw_count": len(raw_jobs),
         "matched_jobs": scored,
         "top_skills": skill_counter.most_common(15),
+        "source_stats": list(source_stats_map.values()),
     }
 
     SNAPSHOT_PATH.parent.mkdir(parents=True, exist_ok=True)

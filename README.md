@@ -39,10 +39,11 @@ So I built this repo to force a different system on myself:
 
 ## How to Use This Repo (30 Minutes / Week)
 
-1. **Read the weekly brief** (auto-opened every Sunday as a GitHub Issue, also saved in [data/weekly_brief.md](./data/weekly_brief.md)).
+1. **Check [05-meta/todo.md](./05-meta/todo.md)** first — only if an automation needs something from you outside Git (e.g., updating a Cloud Automation prompt/schedule in Antigravity Web).
+2. **Read the weekly brief** from your **Antigravity Cloud Automation** (Sundays 4:00 PM IST; raw snapshot also saved in [data/weekly_brief.md](./data/weekly_brief.md)).
    - Strictly capped: max **3** actions · **2** habit swaps · **1** hype item to ignore · **5** best-fit jobs · **1** "Explain / Build It Naked" drill.
-2. **Do the 15–20 minute naked drill** with no AI writing the core logic — build real ownership, not borrowed confidence.
-3. **Close the tab and build.** Don't read raw changelogs every day.
+3. **Do the 15–20 minute naked drill** with no AI writing the core logic — build real ownership, not borrowed confidence.
+4. **Close the tab and build.** Don't read raw changelogs every day.
 
 ---
 
@@ -52,31 +53,32 @@ So I built this repo to force a different system on myself:
 | :--- | :--- |
 | [01-baseline/ai-engineer.md](./01-baseline/ai-engineer.md) | The 20% of AI Engineering (Late 2026) that actually gets hired: Harness, MCP/A2A/AG-UI, Context/Memory, Evals |
 | [01-baseline/modern-dev.md](./01-baseline/modern-dev.md) | Spec-driven, owning software development with coding agents (`AGENTS.md`, verification gates, spotting stale AI output) |
-| [02-swaps/stop-doing.md](./02-swaps/stop-doing.md) | Explicit **Old Habit / Deprecated API → New Canonical Way** table |
+| [02-swaps/stop-doing.md](./02-swaps/stop-doing.md) | Explicit **Old Habit / Fading Approach / Deprecated API → New Canonical Way** table |
 | [02-swaps/ignore-list.md](./02-swaps/ignore-list.md) | Anti-FOMO list of hyped distractions you can safely skip |
 | [03-jobs/criteria.md](./03-jobs/criteria.md) | India + Remote-Global role rubric & honest interview readiness gate |
-| [03-jobs/market-signals.md](./03-jobs/market-signals.md) | Auto-updated top repeating JD skills & best-fit jobs |
+| [03-jobs/market-signals.md](./03-jobs/market-signals.md) | Auto-updated top repeating JD skills, best-fit jobs & **Source Signal Yield** |
 | [04-radar/sources.yaml](./04-radar/sources.yaml) | Verified Tier 1/2/3 official specs, SDKs, practitioners, living repos, and deprecated pattern watch list |
-| [04-radar/upstream-diff.md](./04-radar/upstream-diff.md) | Auto-updated release/archive/activity diff across tracked repos & feeds |
+| [04-radar/upstream-diff.md](./04-radar/upstream-diff.md) | Auto-updated release/archive/activity diff & **Feed Health** across tracked sources |
+| [05-meta/relevance-rubric.md](./05-meta/relevance-rubric.md) | Judgment rubric for **soft obsolescence** (`RISING` / `CANONICAL` / `FADING` / `DEPRECATED`), source pruning & repo self-reorganization |
+| [05-meta/source-ledger.md](./05-meta/source-ledger.md) | Memory of kept, watched, and dropped sources across stateless runs |
+| [05-meta/evolution-log.md](./05-meta/evolution-log.md) | Log of how the repo improves its own structure, sources, and scripts |
+| [05-meta/todo.md](./05-meta/todo.md) | Action items that require your hands outside Git (UI prompts/schedules/secrets) |
+| [05-meta/automation-prompts.md](./05-meta/automation-prompts.md) | Copy-paste prompts for Antigravity Web Cloud Automations |
 | [config/weekly-policy.json](./config/weekly-policy.json) | Hard caps, TTL rules, job scoring weights, and promotion gate |
-| [AGENTS.md](./AGENTS.md) | Rules for AI coding agents editing this repository |
+| [AGENTS.md](./AGENTS.md) | Self-improving agent contract + protected invariants |
 
 ---
 
-## How Automation Works (Free & Deterministic)
+## How Automation Works (Silent Sensors + Self-Improving Brain)
 
-No paid LLM API key required by default. Everything runs on **GitHub Actions + Python 3.12**:
+GitHub Actions alone cannot judge *soft obsolescence* ("nothing officially killed X, the industry just moved on to Y"). So the work is split cleanly:
 
-- **[`.github/workflows/weekly-brief.yml`](./.github/workflows/weekly-brief.yml)** (Sundays 10:00 UTC / 3:30 PM IST, or manual trigger)
-  - Runs `scripts/fetch_radar.py` → checks Tier 1/2/3 repos & feeds for new releases, archive events, and recent posts.
-  - Runs `scripts/fetch_jobs.py` → pulls keyless public job boards (Himalayas, Remotive, Arbeitnow) + Greenhouse boards, scores India/Remote-Global AI Engineer roles, extracts repeating JD skills.
-  - Runs `scripts/audit_staleness.py` → flags docs past TTL or active docs mentioning deprecated SDKs/repos.
-  - Runs `scripts/build_weekly_brief.py` → enforces weekly caps, refreshes this `README.md` dashboard, and opens **one** weekly brief issue.
-- **[`.github/workflows/monthly-prune.yml`](./.github/workflows/monthly-prune.yml)** (1st of each month, 09:00 UTC)
-  - Runs `scripts/audit_staleness.py` and opens a `staleness-audit` issue only if stale docs or deprecated patterns need pruning.
-
-### Optional Future Upgrade: LLM Synthesis
-If you later want plain-English AI summaries of release notes/JDs directly in the weekly issue, you can add a single optional step calling **Gemini API (`google-genai`)** or **Claude API** via a GitHub Actions secret — without changing the core data pipeline.
+1. **Silent Sensors — GitHub Actions (free, deterministic, no issue spam)**
+   - **[`.github/workflows/weekly-brief.yml`](./.github/workflows/weekly-brief.yml)** (Sundays 10:00 UTC / 3:30 PM IST): refreshes repo/feed telemetry (`feed_stats`), live India/Remote-India job telemetry (`source_stats`), TTL checks, and dashboard metrics silently.
+   - **[`.github/workflows/monthly-prune.yml`](./.github/workflows/monthly-prune.yml)** (1st of month, 09:00 UTC / 2:30 PM IST): refreshes `data/staleness_report.md` silently.
+2. **Self-Improving Brain — Antigravity Cloud Automations (Gemini Pro)**
+   - Wakes up 30 minutes after each sensor run (even when your laptop is off), using the prompts in [05-meta/automation-prompts.md](./05-meta/automation-prompts.md).
+   - Reads raw telemetry + searches primary sources for **real market shifts**, drops dead/low-yield sources, adds stronger ones, reorganizes folders/scripts via PR, updates [05-meta/source-ledger.md](./05-meta/source-ledger.md) & [05-meta/evolution-log.md](./05-meta/evolution-log.md), and drops any UI/account action into [05-meta/todo.md](./05-meta/todo.md).
 
 ---
 

@@ -137,14 +137,14 @@ def _strip_ns(tag: str) -> str:
     return tag.split("}", 1)[-1] if "}" in tag else tag
 
 
-def fetch_feed(feed: dict[str, Any], feed_cutoff: datetime, max_items: int = 5) -> list[dict[str, Any]]:
+def fetch_feed(feed: dict[str, Any], feed_cutoff: datetime, max_items: int = 5) -> tuple[list[dict[str, Any]], str | None]:
     items: list[dict[str, Any]] = []
     try:
         raw = http_get(feed["url"])
         root = ET.fromstring(raw)
     except (urllib.error.URLError, TimeoutError, ET.ParseError) as exc:
         print(f"[warn] feed failed {feed['name']}: {exc}", file=sys.stderr)
-        return items
+        return items, str(exc)
 
     for elem in root.iter():
         tag = _strip_ns(elem.tag)
@@ -185,7 +185,7 @@ def fetch_feed(feed: dict[str, Any], feed_cutoff: datetime, max_items: int = 5) 
         if len(items) >= max_items:
             break
 
-    return items
+    return items, None
 
 
 def render_diff_md(snapshot: dict[str, Any], diffs: dict[str, Any], inactive_days: int) -> str:
@@ -291,6 +291,19 @@ def render_diff_md(snapshot: dict[str, Any], diffs: dict[str, Any], inactive_day
         lines.append("_No new feed posts in the lookback window._")
     lines.append("")
 
+    feed_stats = snapshot.get("feed_stats", [])
+    if feed_stats:
+        lines += [
+            "## Feed Health (For Self-Improving Curation)",
+            "",
+            "| Feed | Tier | Recent Items | Status |",
+            "| :--- | :---: | ---: | :--- |",
+        ]
+        for fs in feed_stats:
+            status = f"Error: {fs['error'][:40]}" if fs.get("error") else ("SILENT" if fs["item_count"] == 0 else "OK")
+            lines.append(f"| `{fs['source']}` | T{fs['tier']} | {fs['item_count']} | {status} |")
+        lines.append("")
+
     return "\n".join(lines)
 
 
@@ -319,8 +332,19 @@ def main() -> int:
 
     print(f"Fetching {len(sources.get('feeds', []))} RSS/Atom feeds...")
     feed_items: list[dict[str, Any]] = []
+    feed_stats: list[dict[str, Any]] = []
     for feed in sources.get("feeds", []):
-        feed_items.extend(fetch_feed(feed, feed_cutoff))
+        items, err = fetch_feed(feed, feed_cutoff)
+        feed_items.extend(items)
+        feed_stats.append(
+            {
+                "source": feed["name"],
+                "tier": feed.get("tier", 2),
+                "url": feed["url"],
+                "item_count": len(items),
+                "error": err,
+            }
+        )
 
     newly_archived: list[str] = []
     new_releases: list[dict[str, Any]] = []
@@ -351,6 +375,7 @@ def main() -> int:
         "generated_at": now.isoformat().replace("+00:00", "Z"),
         "repos": repos,
         "feed_items": feed_items,
+        "feed_stats": feed_stats,
         "diffs": diffs,
     }
 

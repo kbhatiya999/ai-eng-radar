@@ -7,7 +7,7 @@ last_reviewed: "2026-12-28"
 
 # Upstream Radar Diff
 
-> Auto-generated on `2026-12-28T23:24:04.251437Z` from [sources.yaml](./sources.yaml).  
+> Auto-generated on `2026-12-28T23:50:19.902405Z` from [sources.yaml](./sources.yaml).  
 > **Why this exists:** What respected maintainers *release, archive, or stop pushing* is a stronger signal than social-media hype.
 
 ## Recent Releases (Last 14 Days)
@@ -34,10 +34,10 @@ last_reviewed: "2026-12-28"
 
 | Repo | Tier | Category | Stars | Last Push | Status |
 | :--- | :---: | :--- | ---: | :--- | :--- |
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | T1 | coding-agent | 160,816 | 2026-12-28 | ACTIVE |
-| [github/spec-kit](https://github.com/github/spec-kit) | T1 | workflow | 157,398 | 2026-12-24 | ACTIVE |
-| [openai/codex](https://github.com/openai/codex) | T1 | coding-agent | 140,435 | 2026-12-28 | ACTIVE |
-| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | T1 | coding-agent | 110,360 | 2026-12-28 | ACTIVE |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | T1 | coding-agent | 160,818 (+2) | 2026-12-28 | ACTIVE |
+| [github/spec-kit](https://github.com/github/spec-kit) | T1 | workflow | 157,402 (+4) | 2026-12-24 | ACTIVE |
+| [openai/codex](https://github.com/openai/codex) | T1 | coding-agent | 140,437 (+2) | 2026-12-28 | ACTIVE |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | T1 | coding-agent | 110,361 (+1) | 2026-12-28 | ACTIVE |
 | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | T1 | reference | 93,275 | 2026-12-26 | ACTIVE |
 | [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | T1 | cookbook | 78,804 | 2026-12-28 | ACTIVE |
 | [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | T1 | cookbook | 56,959 | 2026-12-22 | ACTIVE |
@@ -47,16 +47,16 @@ last_reviewed: "2026-12-28"
 | [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) | T1 | sdk | 25,306 | 2026-12-23 | ACTIVE |
 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | T1 | protocol | 24,071 | 2026-12-28 | ACTIVE |
 | [google/adk-python](https://github.com/google/adk-python) | T1 | sdk | 22,869 | 2026-12-28 | ACTIVE |
-| [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | T1 | cookbook | 18,345 | 2026-12-25 | ACTIVE |
+| [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | T1 | cookbook | 18,346 (+1) | 2026-12-25 | ACTIVE |
 | [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | T1 | sdk | 14,020 | 2026-12-28 | ACTIVE |
 | [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) | T1 | protocol | 10,034 | 2026-12-28 | ACTIVE |
 | [anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python) | T1 | sdk | 8,899 | 2026-12-28 | ACTIVE |
 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | T1 | sdk | 4,171 | 2026-12-28 | ACTIVE |
 | [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) | T1 | sdk | 2,305 | 2026-12-28 | ACTIVE |
-| [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | T3 | learning | 86,033 | 2026-02-05 | STALE (326d) |
-| [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | T3 | learning | 84,514 | 2026-12-28 | ACTIVE |
-| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | T3 | orchestration | 46,924 | 2026-12-28 | ACTIVE |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | T3 | observability | 39,155 | 2026-12-28 | ACTIVE |
+| [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | T3 | learning | 86,034 (+1) | 2026-02-05 | STALE (326d) |
+| [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | T3 | learning | 84,516 (+2) | 2026-12-28 | ACTIVE |
+| [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | T3 | orchestration | 46,925 (+1) | 2026-12-28 | ACTIVE |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | T3 | observability | 39,156 (+1) | 2026-12-28 | ACTIVE |
 | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | T3 | evals | 28,961 | 2026-12-28 | ACTIVE |
 
 ## Recent High-Signal Posts (Last 14 Days)
@@ -79,3 +79,17 @@ last_reviewed: "2026-12-28"
 - **[T1 · Google Developers Blog]** [Using decision models with A2UI](https://developers.googleblog.com/using-decision-models-with-a2ui/) — `recent` (both)
 - **[T1 · Google Developers Blog]** [Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs](https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/) — `recent` (both)
 - **[T1 · Google Developers Blog]** [Self evolving AI in practice: Six emerging enterprise patterns](https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/) — `recent` (both)
+
+## Feed Health (For Self-Improving Curation)
+
+| Feed | Tier | Recent Items | Status |
+| :--- | :---: | ---: | :--- |
+| `Model Context Protocol Blog` | T1 | 1 | OK |
+| `OpenAI News` | T1 | 5 | OK |
+| `Google Developers Blog` | T1 | 5 | OK |
+| `Simon Willison` | T2 | 5 | OK |
+| `Hamel Husain` | T2 | 1 | OK |
+| `Eugene Yan` | T2 | 1 | OK |
+| `Chip Huyen` | T2 | 0 | SILENT |
+| `Lilian Weng` | T2 | 0 | SILENT |
+| `Addy Osmani` | T2 | 0 | SILENT |

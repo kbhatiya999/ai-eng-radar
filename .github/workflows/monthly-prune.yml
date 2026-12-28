@@ -1,17 +1,16 @@
-name: Monthly Staleness & Deprecation Audit
+name: Monthly Staleness Sensor
 
 on:
   schedule:
-    # 1st of every month at 09:00 UTC (14:30 IST)
+    # 1st of every month at 09:00 UTC (14:30 IST) — runs 30 min before Antigravity Monthly Prune
     - cron: "0 9 1 * *"
   workflow_dispatch:
 
 permissions:
-  contents: read
-  issues: write
+  contents: write
 
 jobs:
-  prune-audit:
+  audit-ttl:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -28,18 +27,14 @@ jobs:
       - name: Run staleness audit
         run: python3 scripts/audit_staleness.py
 
-      - name: Open issue if stale items found
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit updated staleness report silently
         run: |
-          COUNT=$(python3 -c "import json; print(json.load(open('data/staleness_summary.json'))['total_issues'])")
-          echo "Found $COUNT stale/deprecated issue(s)."
-          if [ "$COUNT" -gt 0 ]; then
-            gh label create "staleness-audit" --color "D93F0B" --description "Docs past TTL or deprecated API references" --force
-            gh issue create \
-              --title "Staleness Audit — $(date -u +%Y-%m-%d) ($COUNT item(s))" \
-              --label "staleness-audit" \
-              --body-file data/staleness_report.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/staleness_report.md data/staleness_summary.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(sensors): monthly staleness report $(date -u +%Y-%m-%d)"
+            git push
           else
-            echo "Clean bill of health — no issue opened."
+            echo "No changes to commit."
           fi
