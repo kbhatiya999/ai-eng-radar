@@ -2,6 +2,17 @@
 
 > A **diff-and-deprecate** living playbook and weekly automation for transitioning from AI-assisted coding to **owning modern software development** and **Applied AI Engineering** — built to *prune stale habits*, not hoard links.
 
+## Why This Exists *(Written as a Human Proxy)*
+
+When you're trying to level up in your current software developer role *and* prepare for an **Applied AI Engineer** transition at the same time, the internet hands you the worst possible system: endless daily feeds, stale tutorials, and hype threads that pile up faster than anyone can read.
+
+This repo was designed on the owner's behalf around four deliberate bets:
+
+1. **Replace, don't accumulate.** Most learning systems fail because they only append. Here, nothing gets promoted as a habit or fundamental without asking *what older way it replaces* — and a monthly audit flags docs past their shelf life or referencing deprecated SDKs, specs, and archived repos.
+2. **Bridge from AI-assisted shipping to owning engineering.** Using coding agents to ship working software is normal now. The real differentiator is owning what sits underneath: sharp specs before code, architecture boundaries, debugging, automated verification, and **evals** — instead of trusting plausible output.
+3. **Anchor to primary sources, not noise.** Official specs, SDKs, changelogs, and maintained living repos come first. Hard weekly caps (`3` actions, `2` habit swaps, `1` thing to ignore, `5` jobs, `1` no-AI drill) protect attention from daily FOMO.
+4. **Tie learning to real market demand.** Live India and Remote-Global AI Engineer JDs feed repeating skill signals straight back into the weekly focus, paired with an honest readiness gate before mass-applying.
+
 ---
 
 <!-- RADAR:START -->
