@@ -2,16 +2,20 @@
 
 > A **diff-and-deprecate** living playbook and weekly automation for transitioning from AI-assisted coding to **owning modern software development** and **Applied AI Engineering** — built to *prune stale habits*, not hoard links.
 
-## Why This Exists *(Written as a Human Proxy)*
+## Why I Built This
 
-When you're trying to level up in your current software developer role *and* prepare for an **Applied AI Engineer** transition at the same time, the internet hands you the worst possible system: endless daily feeds, stale tutorials, and hype threads that pile up faster than anyone can read.
+I'm a software developer preparing to move into an **Applied AI Engineer** role — and I'm being honest with myself about where I actually am right now.
 
-This repo was designed on the owner's behalf around four deliberate bets:
+In my current role, I've realized I've been stuck in older, weaker habits of building software. I've shipped real projects with Claude's help, which is great for getting things moving, but it's not the same as truly owning the fundamentals, the architecture, the debugging, and the verification underneath. And for the AI Engineer role I'm aiming for, I'm starting close to zero.
 
-1. **Replace, don't accumulate.** Most learning systems fail because they only append. Here, nothing gets promoted as a habit or fundamental without asking *what older way it replaces* — and a monthly audit flags docs past their shelf life or referencing deprecated SDKs, specs, and archived repos.
-2. **Bridge from AI-assisted shipping to owning engineering.** Using coding agents to ship working software is normal now. The real differentiator is owning what sits underneath: sharp specs before code, architecture boundaries, debugging, automated verification, and **evals** — instead of trusting plausible output.
-3. **Anchor to primary sources, not noise.** Official specs, SDKs, changelogs, and maintained living repos come first. Hard weekly caps (`3` actions, `2` habit swaps, `1` thing to ignore, `5` jobs, `1` no-AI drill) protect attention from daily FOMO.
-4. **Tie learning to real market demand.** Live India and Remote-Global AI Engineer JDs feed repeating skill signals straight back into the weekly focus, paired with an honest readiness gate before mass-applying.
+Trying to catch up through daily AI news, viral threads, and giant "awesome" lists only makes it worse — they pile up old and new advice together until everything contradicts itself and goes stale in a month.
+
+So I built this repo to force a different system on myself:
+
+1. **Replace old ways, don't just pile up new ones.** Whenever a better practice, spec, or SDK replaces an old one, the old one gets marked as deprecated and dropped. A monthly audit checks for docs past their shelf life, archived repos, and outdated APIs.
+2. **Go from prompting software to owning it.** Using coding agents is normal now. What I need to build is the muscle underneath: writing clear specs before prompting, spotting when an agent pulls a stale pattern, verifying with real tests and **evals**, and being able to explain my systems without AI carrying me.
+3. **Stick to credible sources and hard caps.** Official specs, SDKs, changelogs, and actively maintained repos come first. Every weekly brief is capped (`3` things to learn, `2` habit swaps, `1` thing to ignore, `5` jobs, `1` no-AI drill) so I spend 30 minutes learning and the rest actually building.
+4. **Stay grounded in the real job market.** Pulling live India and Remote-Global AI Engineer JDs shows which skills hiring managers actually repeat — and keeps me honest about whether I'm ready before mass-applying.
 
 ---
 
