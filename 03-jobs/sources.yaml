@@ -1,0 +1,26 @@
+# Keyless public job board APIs (all verified HTTP 200 on 2026-12-28)
+# Gracefully skipped if an endpoint rate-limits or changes shape.
+
+verified_at: "2026-12-28"
+
+public_apis:
+  - name: Himalayas
+    type: himalayas
+    url: https://himalayas.app/jobs/api?limit=50
+  - name: Remotive
+    type: remotive
+    url: https://remotive.com/api/remote-jobs?search=ai+engineer&limit=50
+  - name: Arbeitnow
+    type: arbeitnow
+    url: https://www.arbeitnow.com/api/job-board-api
+
+# Direct company Greenhouse public JSON boards (strong signal for real AI Engineering JDs)
+greenhouse_boards:
+  - name: Anthropic
+    board: anthropic
+  - name: Databricks
+    board: databricks
+  - name: Vercel
+    board: vercel
+  - name: Razorpay
+    board: razorpaysoftwareprivatelimited

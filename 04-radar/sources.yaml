@@ -1,0 +1,190 @@
+# Tiered source registry for ai-eng-radar
+# Tier 1: Ground truth (official specs, SDKs, changelogs, lab engineering)
+# Tier 2: High-signal practitioners (real-world production lessons & evals)
+# Tier 3: Living GitHub repos (track push recency, releases, and archive events)
+
+verified_at: "2026-12-28"
+
+repos:
+  # --- Tier 1: Official Protocols & Specs ---
+  - repo: modelcontextprotocol/modelcontextprotocol
+    tier: 1
+    category: protocol
+    lens: ai-engineer
+    why: Official MCP specification (stateless 2026-07-28 revision, OAuth 2.0/OIDC, Apps & Tasks extensions)
+  - repo: modelcontextprotocol/python-sdk
+    tier: 1
+    category: sdk
+    lens: ai-engineer
+    why: Official MCP Python SDK (v2 tracks latest spec)
+  - repo: modelcontextprotocol/typescript-sdk
+    tier: 1
+    category: sdk
+    lens: ai-engineer
+    why: Official MCP TypeScript SDK
+  - repo: modelcontextprotocol/servers
+    tier: 1
+    category: reference
+    lens: ai-engineer
+    why: Reference MCP server implementations
+  - repo: a2aproject/A2A
+    tier: 1
+    category: protocol
+    lens: ai-engineer
+    why: Agent2Agent (A2A) open protocol spec (agent cards, task lifecycle)
+  - repo: a2aproject/a2a-python
+    tier: 1
+    category: sdk
+    lens: ai-engineer
+    why: Official A2A Python SDK
+  - repo: ag-ui-protocol/ag-ui
+    tier: 1
+    category: protocol
+    lens: both
+    why: Agent-User Interaction (AG-UI) event protocol bridging agent backends to UIs
+  - repo: agentsmd/agents.md
+    tier: 1
+    category: workflow
+    lens: modern-dev
+    why: Open AGENTS.md convention for guiding coding agents across repositories
+
+  # --- Tier 1: Lab SDKs, Agent Runtimes & Coding Agents ---
+  - repo: anthropics/claude-agent-sdk-python
+    tier: 1
+    category: sdk
+    lens: ai-engineer
+    why: Anthropic Claude Agent SDK for Python
+  - repo: anthropics/claude-cookbooks
+    tier: 1
+    category: cookbook
+    lens: ai-engineer
+    why: Official Claude recipes (context engineering, memory, tool use, evals)
+  - repo: anthropics/claude-code
+    tier: 1
+    category: coding-agent
+    lens: modern-dev
+    why: Claude Code CLI releases & workflow changes
+  - repo: openai/openai-agents-python
+    tier: 1
+    category: sdk
+    lens: ai-engineer
+    why: OpenAI Agents SDK (Responses API era; replaces sunset Assistants API)
+  - repo: openai/openai-cookbook
+    tier: 1
+    category: cookbook
+    lens: ai-engineer
+    why: Official OpenAI production guides and recipes
+  - repo: openai/codex
+    tier: 1
+    category: coding-agent
+    lens: modern-dev
+    why: OpenAI Codex CLI releases & harness patterns
+  - repo: google/adk-python
+    tier: 1
+    category: sdk
+    lens: ai-engineer
+    why: Google Agent Development Kit (ADK) with MCP & A2A support
+  - repo: googleapis/python-genai
+    tier: 1
+    category: sdk
+    lens: ai-engineer
+    why: Unified Google GenAI Python SDK (replaces EOL google-generativeai)
+  - repo: google-gemini/cookbook
+    tier: 1
+    category: cookbook
+    lens: ai-engineer
+    why: Official Gemini API recipes and examples
+  - repo: google-gemini/gemini-cli
+    tier: 1
+    category: coding-agent
+    lens: modern-dev
+    why: Gemini CLI coding agent releases
+  - repo: github/spec-kit
+    tier: 1
+    category: workflow
+    lens: modern-dev
+    why: GitHub Spec Kit for spec-driven development with coding agents
+
+  # --- Tier 3: Production Eval, Observability, Orchestration & Living Guides ---
+  - repo: langfuse/langfuse
+    tier: 3
+    category: observability
+    lens: ai-engineer
+    why: Open-source LLM tracing, evals, and prompt management on OpenTelemetry
+  - repo: promptfoo/promptfoo
+    tier: 3
+    category: evals
+    lens: both
+    why: CI-friendly evals, regression tests, and red-teaming for prompts/agents/RAG
+  - repo: langchain-ai/langgraph
+    tier: 3
+    category: orchestration
+    lens: ai-engineer
+    why: Stateful graph orchestration reference (learn concepts before framework lock-in)
+  - repo: rohitg00/ai-engineering-from-scratch
+    tier: 3
+    category: learning
+    lens: ai-engineer
+    why: Actively maintained first-principles AI engineering curriculum
+  - repo: mlabonne/llm-course
+    tier: 3
+    category: learning
+    lens: ai-engineer
+    why: Popular LLM engineering reference (watch push recency for staleness)
+
+feeds:
+  # --- Tier 1: Official Blogs & Protocol News ---
+  - name: Model Context Protocol Blog
+    url: https://blog.modelcontextprotocol.io/index.xml
+    tier: 1
+    lens: ai-engineer
+  - name: OpenAI News
+    url: https://openai.com/news/rss.xml
+    tier: 1
+    lens: both
+  - name: Google Developers Blog
+    url: https://developers.googleblog.com/rss/
+    tier: 1
+    lens: both
+
+  # --- Tier 2: High-Signal Practitioners ---
+  - name: Simon Willison
+    url: https://simonwillison.net/atom/everything/
+    tier: 2
+    lens: both
+  - name: Hamel Husain
+    url: https://hamel.dev/index.xml
+    tier: 2
+    lens: ai-engineer
+  - name: Eugene Yan
+    url: https://eugeneyan.com/rss/
+    tier: 2
+    lens: ai-engineer
+  - name: Chip Huyen
+    url: https://huyenchip.com/feed.xml
+    tier: 2
+    lens: ai-engineer
+  - name: Lilian Weng
+    url: https://lilianweng.github.io/index.xml
+    tier: 2
+    lens: ai-engineer
+  - name: Addy Osmani
+    url: https://addyosmani.com/rss.xml
+    tier: 2
+    lens: modern-dev
+
+# Explicitly tracked deprecations / archived sources.
+# audit_staleness.py flags any active doc (outside 02-swaps/ and 04-radar/) mentioning these patterns.
+deprecated_patterns:
+  - pattern: "google-generativeai"
+    replacement: "google-genai (unified Google GenAI SDK)"
+    since: "2025-11"
+  - pattern: "openai.beta.assistants"
+    replacement: "OpenAI Responses API + OpenAI Agents SDK"
+    since: "2026-08-26"
+  - pattern: "assistants api"
+    replacement: "OpenAI Responses API (Assistants API sunset Aug 26, 2026)"
+    since: "2026-08-26"
+  - pattern: "anthropics/courses"
+    replacement: "anthropics/claude-cookbooks + official Claude docs (repo archived Aug 2026)"
+    since: "2026-08-28"

@@ -1,0 +1,132 @@
+{
+  "version": "1.0",
+  "owner_profile": {
+    "current_state": "Software Developer who ships real projects with AI coding agents (Claude) and wants to transition from AI-prompting builder to owning engineer and Applied AI Engineer",
+    "target_roles": [
+      "AI Engineer",
+      "Applied AI Engineer",
+      "LLM Engineer",
+      "Agentic AI Engineer",
+      "AI Software Engineer"
+    ],
+    "excluded_role_patterns": [
+      "phd",
+      "research scientist",
+      "postdoc",
+      "computer vision research",
+      "robotics hardware",
+      "sales engineer",
+      "solutions consultant",
+      "data entry",
+      "annotator",
+      "prompt writer",
+      "account executive",
+      "recruiter",
+      "product manager",
+      "marketing",
+      "intern"
+    ],
+    "target_regions": [
+      "india",
+      "bengaluru",
+      "bangalore",
+      "hyderabad",
+      "pune",
+      "mumbai",
+      "gurugram",
+      "gurgaon",
+      "noida",
+      "delhi",
+      "chennai",
+      "remote",
+      "anywhere",
+      "worldwide",
+      "global",
+      "apac"
+    ],
+    "excluded_only_regions": [
+      "us only",
+      "usa only",
+      "united states only",
+      "uk only",
+      "eu only",
+      "europe only",
+      "canada only",
+      "germany only",
+      "latam only",
+      "americas only",
+      "must be authorized to work in the united states",
+      "us citizenship required",
+      "security clearance"
+    ]
+  },
+  "weekly_caps": {
+    "max_learn_actions": 3,
+    "max_swaps": 2,
+    "max_ignore_items": 1,
+    "max_jobs": 5,
+    "max_top_jd_skills": 2,
+    "max_naked_drills": 1
+  },
+  "ttl_days": {
+    "ephemeral_tactic": 60,
+    "sdk_or_protocol": 90,
+    "workflow_practice": 120,
+    "durable_fundamental": 365
+  },
+  "staleness": {
+    "repo_inactive_warning_days": 180,
+    "release_lookback_days": 14,
+    "feed_lookback_days": 14
+  },
+  "job_scoring": {
+    "apply_now_threshold": 60,
+    "stretch_threshold": 35,
+    "skill_keywords": [
+      "python",
+      "typescript",
+      "evals",
+      "evaluation",
+      "rag",
+      "retrieval",
+      "embeddings",
+      "hybrid search",
+      "reranking",
+      "agents",
+      "agentic",
+      "tool calling",
+      "function calling",
+      "mcp",
+      "a2a",
+      "ag-ui",
+      "langgraph",
+      "openai",
+      "anthropic",
+      "claude",
+      "gemini",
+      "adk",
+      "observability",
+      "tracing",
+      "langfuse",
+      "promptfoo",
+      "opentelemetry",
+      "guardrails",
+      "structured outputs",
+      "streaming",
+      "latency",
+      "caching",
+      "fastapi",
+      "postgres",
+      "pgvector",
+      "docker",
+      "ci/cd",
+      "pytest",
+      "fine-tuning",
+      "vllm",
+      "llmops"
+    ]
+  },
+  "promotion_gate": {
+    "rule": "A new tool, protocol, or workflow does NOT overwrite a canonical fundamental until it has Tier-1 official docs/spec maturity or sustained production adoption verified by at least 2 Tier-1/Tier-2 sources."
+  }
+}

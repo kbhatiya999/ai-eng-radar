@@ -1,0 +1,63 @@
+name: Weekly AI Eng Radar
+
+on:
+  schedule:
+    # Every Sunday 10:00 UTC (15:30 IST)
+    - cron: "0 10 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  weekly-brief:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Fetch upstream repo & feed radar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/fetch_radar.py
+
+      - name: Fetch & score India/Remote AI Engineer jobs
+        run: python3 scripts/fetch_jobs.py
+
+      - name: Audit docs for staleness & deprecations
+        run: python3 scripts/audit_staleness.py
+
+      - name: Build capped weekly brief & refresh README
+        run: python3 scripts/build_weekly_brief.py
+
+      - name: Commit updated snapshots and docs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ 03-jobs/market-signals.md 04-radar/upstream-diff.md README.md
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(radar): weekly update $(date -u +%Y-%m-%d)"
+            git push
+          else
+            echo "No changes to commit."
+          fi
+
+      - name: Open weekly brief issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TITLE="Weekly AI Eng Radar — $(date -u +%Y-%m-%d)"
+          gh label create "weekly-brief" --color "0E8A16" --description "Capped weekly learning, swaps, and job digest" --force
+          gh issue create \
+            --title "$TITLE" \
+            --label "weekly-brief" \
+            --body-file data/weekly_brief.md

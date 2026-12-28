@@ -1,0 +1,320 @@
+{
+  "generated_at": "2026-12-28T23:24:43.225044Z",
+  "raw_count": 1874,
+  "matched_jobs": [
+    {
+      "source": "Greenhouse:Databricks",
+      "company": "Databricks",
+      "title": "Sr Software Engineer - Agentic Applications (Full Stack)",
+      "location": "Bengaluru, India",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
+      "score": 95,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "agents",
+        "agentic",
+        "langgraph",
+        "observability",
+        "tracing",
+        "ci/cd"
+      ],
+      "gap_skills": [
+        "agents",
+        "agentic",
+        "langgraph",
+        "observability",
+        "tracing"
+      ]
+    },
+    {
+      "source": "Greenhouse:Anthropic",
+      "company": "Anthropic",
+      "title": "Applied AI Architect",
+      "location": "Mumbai, India",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+      "score": 79,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "evals",
+        "evaluation",
+        "anthropic",
+        "claude"
+      ],
+      "gap_skills": [
+        "evals",
+        "evaluation",
+        "anthropic",
+        "claude"
+      ]
+    },
+    {
+      "source": "Greenhouse:Anthropic",
+      "company": "Anthropic",
+      "title": "Applied AI Architect ( Global Customers)",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5461252008",
+      "score": 79,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "evals",
+        "evaluation",
+        "anthropic",
+        "claude"
+      ],
+      "gap_skills": [
+        "evals",
+        "evaluation",
+        "anthropic",
+        "claude"
+      ]
+    },
+    {
+      "source": "Greenhouse:Anthropic",
+      "company": "Anthropic",
+      "title": "Applied AI Architect, Beneficial Deployment",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
+      "score": 71,
+      "bucket": "Apply Now",
+      "skills": [
+        "evals",
+        "agents",
+        "anthropic",
+        "claude"
+      ],
+      "gap_skills": [
+        "evals",
+        "agents",
+        "anthropic",
+        "claude"
+      ]
+    },
+    {
+      "source": "Greenhouse:Anthropic",
+      "company": "Anthropic",
+      "title": "Applied AI Architect, Cybersecurity",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507935008",
+      "score": 71,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "evaluation",
+        "anthropic",
+        "claude",
+        "ci/cd"
+      ],
+      "gap_skills": [
+        "evaluation",
+        "anthropic",
+        "claude"
+      ]
+    },
+    {
+      "source": "Greenhouse:Databricks",
+      "company": "Databricks",
+      "title": "Forward Deployed Engineer (FDE) ",
+      "location": "Remote - India",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
+      "score": 59,
+      "bucket": "Stretch",
+      "skills": [
+        "python",
+        "typescript",
+        "evaluation",
+        "agents"
+      ],
+      "gap_skills": [
+        "evaluation",
+        "agents"
+      ]
+    },
+    {
+      "source": "Greenhouse:Databricks",
+      "company": "Databricks",
+      "title": "Senior Forward Deployed Engineer (Sr FDE)",
+      "location": "Remote - India",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876680002",
+      "score": 59,
+      "bucket": "Stretch",
+      "skills": [
+        "python",
+        "typescript",
+        "evaluation",
+        "agents"
+      ],
+      "gap_skills": [
+        "evaluation",
+        "agents"
+      ]
+    },
+    {
+      "source": "Greenhouse:Databricks",
+      "company": "Databricks",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Public Sector ",
+      "location": "Alabama; Chicago, Illinois; Columbus, Ohio; Connecticut; Florida; Indiana; Maryland; New Jersey; Remote - Arizona; Remote - California; Remote - Colorado; Remote - Georgia; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - North Carolina; Remote - Ohio; Remote - Pennsylvania; Remote - Texas; Remote - Virginia; Remote - Washington D.C.; San Diego, California; South Carolina",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8657488002",
+      "score": 59,
+      "bucket": "Stretch",
+      "skills": [
+        "python",
+        "typescript",
+        "evaluation",
+        "agents"
+      ],
+      "gap_skills": [
+        "evaluation",
+        "agents"
+      ]
+    },
+    {
+      "source": "Greenhouse:Anthropic",
+      "company": "Anthropic",
+      "title": "Applied AI Architect, Partnerships",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447368008",
+      "score": 55,
+      "bucket": "Stretch",
+      "skills": [
+        "anthropic"
+      ],
+      "gap_skills": [
+        "anthropic"
+      ]
+    },
+    {
+      "source": "Greenhouse:Databricks",
+      "company": "Databricks",
+      "title": "Staff Forward Deployed Engineer",
+      "location": "Remote - India",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8530855002",
+      "score": 55,
+      "bucket": "Stretch",
+      "skills": [
+        "python",
+        "rag",
+        "agents",
+        "mcp",
+        "guardrails"
+      ],
+      "gap_skills": [
+        "rag",
+        "agents",
+        "mcp",
+        "guardrails"
+      ]
+    },
+    {
+      "source": "Greenhouse:Databricks",
+      "company": "Databricks",
+      "title": "Sr Manager - FDE (Forward Deployed Engineering)",
+      "location": "Remote - India",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002",
+      "score": 51,
+      "bucket": "Stretch",
+      "skills": [
+        "python",
+        "typescript",
+        "agents"
+      ],
+      "gap_skills": [
+        "agents"
+      ]
+    },
+    {
+      "source": "Greenhouse:Databricks",
+      "company": "Databricks",
+      "title": "Manager - FDE (Forward Deployed Engineering)",
+      "location": "Remote - India",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8503068002",
+      "score": 43,
+      "bucket": "Stretch",
+      "skills": [
+        "agents"
+      ],
+      "gap_skills": [
+        "agents"
+      ]
+    },
+    {
+      "source": "Greenhouse:Databricks",
+      "company": "Databricks",
+      "title": "Manager/Sr. Manager, AI Forward Deployed Engineering",
+      "location": "Bengaluru, India",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8630019002",
+      "score": 43,
+      "bucket": "Stretch",
+      "skills": [
+        "agents"
+      ],
+      "gap_skills": [
+        "agents"
+      ]
+    }
+  ],
+  "top_skills": [
+    [
+      "python",
+      9
+    ],
+    [
+      "agents",
+      9
+    ],
+    [
+      "evaluation",
+      6
+    ],
+    [
+      "anthropic",
+      5
+    ],
+    [
+      "claude",
+      4
+    ],
+    [
+      "typescript",
+      4
+    ],
+    [
+      "evals",
+      3
+    ],
+    [
+      "ci/cd",
+      2
+    ],
+    [
+      "agentic",
+      1
+    ],
+    [
+      "langgraph",
+      1
+    ],
+    [
+      "observability",
+      1
+    ],
+    [
+      "tracing",
+      1
+    ],
+    [
+      "rag",
+      1
+    ],
+    [
+      "mcp",
+      1
+    ],
+    [
+      "guardrails",
+      1
+    ]
+  ]
+}
