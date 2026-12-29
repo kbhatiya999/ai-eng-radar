@@ -2,7 +2,7 @@ name: Monthly Staleness Sensor
 
 on:
   schedule:
-    # 1st of every month at 09:00 UTC (14:30 IST) — runs 30 min before Antigravity Monthly Prune
+    # 1st of every month at 09:00 UTC (14:30 IST) — supports 1st-Sunday Deep Prune inside weekly-radar
     - cron: "0 9 1 * *"
   workflow_dispatch:
 

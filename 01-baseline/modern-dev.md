@@ -2,7 +2,7 @@
 status: CURRENT
 category: modern-dev-baseline
 ttl_days: 90
-last_reviewed: "2026-12-28"
+last_reviewed: "2026-12-29"
 replaces: "Ad-hoc vibe coding, copy-pasting snippets from chat, and unverified AI-generated PRs"
 ---
 
@@ -32,8 +32,9 @@ Use this on **every real feature** (adapted from `AGENTS.md`, `github/spec-kit`,
    - Numbered requirements (what it *must* do)
    - Explicit **out-of-scope** items (stops agents from over-engineering!)
    - At least **1 misuse/failure case** (timeouts, bad input, auth bypass)
-2. **Keep repo rules in `AGENTS.md`.**
-   - Short, actionable rules: how to build, how to test, folder boundaries, forbidden patterns, current SDK versions. (Supported across Claude Code, Codex, Gemini CLI, and 60k+ repos.)
+2. **Keep `AGENTS.md` short — enforce hard rules in the harness, not prose.**
+   - Put *only* what the agent can't discover by reading the repo (build/test commands, hidden gotchas, decisions not in code). Prune stale model workarounds, folder maps, and `IMPORTANT`/`MUST` shouting whenever models upgrade ([Claude Code best practices, Dec 2026](https://code.claude.com/docs/en/best-practices)).
+   - Zero-exception rules (*never read `.env`, always pass typecheck*) belong in **deterministic hooks, deny rules, sandboxes, and CI** — not repeated in prompt prose.
 3. **Ask for a plan first — interrupt bad assumptions early.**
    - Reject plans that introduce unnecessary abstractions, new dependencies, or deprecated APIs.
 4. **Require executable proof before "done."**

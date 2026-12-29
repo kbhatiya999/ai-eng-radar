@@ -2,7 +2,7 @@
 status: CURRENT
 category: meta-evolution
 ttl_days: 365
-last_reviewed: "2026-12-28"
+last_reviewed: "2026-12-29"
 ---
 
 # Repo Evolution Log
@@ -33,3 +33,18 @@ last_reviewed: "2026-12-28"
 - **Changes made:**
   1. Retired `05-meta/automations/monthly-prune.md` and folded its deep prune & restructure pass into `05-meta/automations/weekly-radar.md` (`v2`, triggered automatically on the **1st Sunday** of each month, day 1–7).
   2. Added `05-meta/automations/daily-pulse.md` (`v1`, Daily at 9:00 AM IST) — strictly **low-noise**: only surfaces fresh high-fit jobs (`>= 60`), urgent Tier-1 breaking changes/archivals, or `todo.md`/drift alerts; otherwise prints a 3-line quiet-day note.
+
+## 2026-12-29 — v2.3: Ashby Support, `"Indiana" != "India"` Fix, Engineering Feeds & Soft-Obsolescence Swaps
+- **Problems diagnosed:**
+  1. `scripts/fetch_jobs.py` used substring matching (`"india" in loc_low`), causing US Public Sector role listing `"Indiana"` to falsely match India!
+  2. High-signal India AI hiring (OpenAI, Sarvam, Outmarket, Applied Intuition, Metaforms) lives on **Ashby**, which `fetch_jobs.py` couldn't fetch yet.
+  3. `04-radar/sources.yaml` lacked an Anthropic engineering/playbook feed, still tracked stale `mlabonne/llm-course` (326d inactive), and pulled PR fluff from `OpenAI News`.
+  4. `README.md` and `.github/workflows/monthly-prune.yml` still referenced the retired `monthly-prune` automation.
+  5. `scripts/fetch_radar.py` had a dead overwritten `feeds = sorted(...)` call.
+- **Changes made:**
+  1. Fixed word-boundary location matching (`contains_term`) and added `fetch_ashby` in `scripts/fetch_jobs.py`.
+  2. Added 5 verified India Greenhouse boards (`enterpret`, `prodigal`, `karya`, `emergenceai`, `gitlab`) and 5 verified Ashby boards (`openai`, `sarvam`, `outmarket`, `applied`, `metaforms`) to `03-jobs/sources.yaml`.
+  3. Replaced `OpenAI News` with `OpenAI Developer Blog`, added `Anthropic Engineering Blog` + `Claude Blog` (via `Olshansk/rss-feeds`), dropped `mlabonne/llm-course`, and added rising watch repo `a2ui-project/a2ui` in `04-radar/sources.yaml`.
+  4. Updated `01-baseline/ai-engineer.md`, `01-baseline/modern-dev.md`, and `02-swaps/stop-doing.md` with Dec 2026 primary-source shifts (deterministic harness vs prose `AGENTS.md`, unhobbling over-scaffolded agent harnesses, eval run-to-run variance & trace reading, MCP+A2A under LF AAIF).
+  5. Removed dead sort in `scripts/fetch_radar.py` and fixed stale `monthly-prune` references in `README.md` and `.github/workflows/monthly-prune.yml`.
+- **How to evaluate next run:** Trigger/wait for next `weekly-brief.yml` sensor run and inspect `source_stats` + `feed_stats`. Drop `Arbeitnow` (and any 0-yield boards after 2 runs), confirm `Ashby:*` parses cleanly with zero errors, verify `Indiana` role no longer matches, and evaluate `Claude Blog` noise ratio.

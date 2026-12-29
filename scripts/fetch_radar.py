@@ -271,12 +271,6 @@ def render_diff_md(snapshot: dict[str, Any], diffs: dict[str, Any], inactive_day
     lines += ["## Recent High-Signal Posts (Last 14 Days)", ""]
     feeds = sorted(
         snapshot["feed_items"],
-        key=lambda x: (x.get("tier", 9), x.get("published_at") or ""),
-        reverse=False,
-    )
-    # Sort newest first within each tier
-    feeds = sorted(
-        snapshot["feed_items"],
         key=lambda x: x.get("published_at") or "",
         reverse=True,
     )

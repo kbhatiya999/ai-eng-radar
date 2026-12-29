@@ -76,9 +76,9 @@ GitHub Actions alone cannot judge *soft obsolescence* ("nothing officially kille
 
 1. **Silent Sensors — GitHub Actions (free, deterministic, no issue spam)**
    - **[`.github/workflows/weekly-brief.yml`](./.github/workflows/weekly-brief.yml)** (Sundays 10:00 UTC / 3:30 PM IST): refreshes repo/feed telemetry (`feed_stats`), live India/Remote-India job telemetry (`source_stats`), TTL checks, and dashboard metrics silently.
-   - **[`.github/workflows/monthly-prune.yml`](./.github/workflows/monthly-prune.yml)** (1st of month, 09:00 UTC / 2:30 PM IST): refreshes `data/staleness_report.md` silently.
+   - **[`.github/workflows/monthly-prune.yml`](./.github/workflows/monthly-prune.yml)** (1st of month, 09:00 UTC / 2:30 PM IST): refreshes `data/staleness_report.md` silently to feed the 1st-Sunday deep prune.
 2. **Self-Improving Brain — Antigravity Cloud Automations (Gemini Pro)**
-   - Wakes up 30 minutes after each sensor run (even when your laptop is off), using the prompts in [05-meta/automation-prompts.md](./05-meta/automation-prompts.md).
+   - Runs **daily** (low-noise pulse) and **weekly** (Sundays 4:00 PM IST, with a 1st-Sunday deep prune), using the versioned specs in [05-meta/automations/](./05-meta/automations/) (indexed at [05-meta/automation-prompts.md](./05-meta/automation-prompts.md)).
    - Reads raw telemetry + searches primary sources for **real market shifts**, drops dead/low-yield sources, adds stronger ones, reorganizes folders/scripts via PR, updates [05-meta/source-ledger.md](./05-meta/source-ledger.md) & [05-meta/evolution-log.md](./05-meta/evolution-log.md), and drops any UI/account action into [05-meta/todo.md](./05-meta/todo.md).
 
 ---

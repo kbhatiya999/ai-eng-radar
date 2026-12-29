@@ -143,6 +143,46 @@ def fetch_greenhouse(name: str, board: str) -> list[dict[str, Any]]:
     return jobs
 
 
+def fetch_ashby(name: str, board: str) -> list[dict[str, Any]]:
+    url = f"https://api.ashbyhq.com/posting-api/job-board/{board}"
+    data = http_get_json(url)
+    jobs: list[dict[str, Any]] = []
+    for item in data.get("jobs", []):
+        if item.get("isListed") is False:
+            continue
+        locations: list[str] = []
+        primary_loc = item.get("location")
+        if primary_loc:
+            locations.append(str(primary_loc))
+        for sec in item.get("secondaryLocations") or []:
+            sec_loc = sec.get("location") if isinstance(sec, dict) else None
+            if sec_loc and str(sec_loc) not in locations:
+                locations.append(str(sec_loc))
+        loc = "; ".join(locations)
+        workplace = str(item.get("workplaceType") or "").lower()
+        desc = item.get("descriptionPlain") or strip_html(item.get("descriptionHtml", ""))
+        jobs.append(
+            {
+                "source": f"Ashby:{name}",
+                "title": item.get("title", ""),
+                "company": name,
+                "location": loc,
+                "url": item.get("jobUrl") or item.get("applyUrl") or "",
+                "description": desc,
+                "remote": bool(item.get("isRemote")) or workplace == "remote" or "remote" in loc.lower(),
+            }
+        )
+    return jobs
+
+
+def contains_term(text: str, terms: tuple[str, ...] | list[str]) -> bool:
+    for term in terms:
+        pattern = r"(?<![a-z0-9])" + re.escape(term.lower()) + r"(?![a-z0-9])"
+        if re.search(pattern, text):
+            return True
+    return False
+
+
 def extract_skills(text: str, vocab: list[str]) -> list[str]:
     low = text.lower()
     found: list[str] = []
@@ -172,13 +212,14 @@ def score_job(job: dict[str, Any], policy: dict[str, Any]) -> dict[str, Any] | N
     # 3. Region check (India hubs or genuinely Remote-Global; exclude single-country non-India remotes)
     if any(ex in loc_low for ex in profile["excluded_only_regions"]):
         return None
-    india_hit = any(
-        k in loc_low
-        for k in ("india", "bengaluru", "bangalore", "hyderabad", "pune", "mumbai", "gurugram", "gurgaon", "noida", "delhi", "chennai")
+    india_terms = (
+        "india", "bengaluru", "bangalore", "hyderabad", "pune", "mumbai",
+        "gurugram", "gurgaon", "noida", "delhi", "chennai",
     )
-    global_remote = any(
-        k in loc_low
-        for k in ("worldwide", "anywhere", "global", "apac", "remote - global", "remote (global)")
+    india_hit = contains_term(loc_low, india_terms)
+    global_remote = contains_term(
+        loc_low,
+        ("worldwide", "anywhere", "global", "apac", "remote - global", "remote (global)"),
     ) or loc_low.strip() == "remote"
     if not (india_hit or global_remote):
         return None
@@ -188,9 +229,9 @@ def score_job(job: dict[str, Any], policy: dict[str, Any]) -> dict[str, Any] | N
 
     if any(k in title_low for k in ("applied ai", "ai engineer", "llm engineer", "agentic")):
         score += 20
-    if any(k in loc_low for k in ("india", "bengaluru", "bangalore", "hyderabad", "pune", "mumbai", "gurugram", "gurgaon", "noida", "chennai")):
+    if india_hit:
         score += 15
-    elif any(k in loc_low for k in ("worldwide", "anywhere", "global", "apac")):
+    elif contains_term(loc_low, ("worldwide", "anywhere", "global", "apac")):
         score += 10
 
     # Reward production AI signals (evals, agents, RAG, tracing, tool calling)
@@ -324,6 +365,17 @@ def main() -> int:
             source_stats_map[sname] = {"source": sname, "raw_count": len(batch), "matched_count": 0, "error": None}
         except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError) as exc:
             print(f"[warn] greenhouse failed {sname}: {exc}", file=sys.stderr)
+            source_stats_map[sname] = {"source": sname, "raw_count": 0, "matched_count": 0, "error": str(exc)}
+
+    for ab in sources.get("ashby_boards", []):
+        sname = f"Ashby:{ab['name']}"
+        try:
+            batch = fetch_ashby(ab["name"], ab["board"])
+            print(f"  {sname}: {len(batch)} postings")
+            raw_jobs.extend(batch)
+            source_stats_map[sname] = {"source": sname, "raw_count": len(batch), "matched_count": 0, "error": None}
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError) as exc:
+            print(f"[warn] ashby failed {sname}: {exc}", file=sys.stderr)
             source_stats_map[sname] = {"source": sname, "raw_count": 0, "matched_count": 0, "error": str(exc)}
 
     seen_urls: set[str] = set()
