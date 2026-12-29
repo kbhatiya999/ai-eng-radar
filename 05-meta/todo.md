@@ -2,7 +2,7 @@
 status: CURRENT
 category: meta-todo
 ttl_days: 30
-last_reviewed: "2026-12-28"
+last_reviewed: "2026-12-29"
 ---
 
 # Human To-Do Queue (Things the Agent Cannot Change Alone)
@@ -14,14 +14,12 @@ last_reviewed: "2026-12-28"
 
 ## Pending To-Dos (Max 3 Active)
 
-- [ ] **Deploy `daily-pulse` `v1` → `antigravity.google.com/remote/sidecars`**
-  - Source: [`05-meta/automations/daily-pulse.md`](./automations/daily-pulse.md)
-  - Schedule: **Daily at 9:00 AM IST** (`Asia/Kolkata`) · Model: `Remote · Gemini Pro`
-  - Toggle **ON**, then reply `done` (or set `deployed_version: 1`).
+_Nothing needed from you right now — both Cloud Automations are deployed and in sync._
 
 ---
 
 ## Done / Cleared
 
+- [x] `2026-12-29` — Verified **`daily-pulse` (`v1`)** and **`weekly-radar` (`v3`)** end-to-end; merged PR #2 (`51dd21e`) and confirmed `0` drift.
 - [x] `2026-12-29` — Confirmed `weekly-radar` `v3` running live in Antigravity Web (merged PR #1 after dropping `404` `enterpret` board; refreshed live Ashby/Greenhouse/RSS telemetry).
 - [x] `2026-12-28` — Unmade redundant scaffolding: removed `.github/workflows/`, `scripts/build_weekly_brief.py`, `data/weekly_brief.md`, and `05-meta/automation-prompts.md`. One system only (**Antigravity Cloud Automations + 3 Python sensor scripts**).

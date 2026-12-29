@@ -1,17 +1,8 @@
 {
-  "generated_at": "2026-12-29T00:53:29.308275Z",
-  "total_issues": 1,
+  "generated_at": "2026-12-29T08:45:59.878876Z",
+  "total_issues": 0,
   "overdue_docs": [],
   "missing_frontmatter": [],
   "deprecated_hits": [],
-  "automation_drift": [
-    {
-      "id": "daily-pulse",
-      "file": "05-meta/automations/daily-pulse.md",
-      "version": 1,
-      "deployed_version": 0,
-      "status": "ACTIVE",
-      "schedule": "Every day at 09:00 IST"
-    }
-  ]
+  "automation_drift": []
 }

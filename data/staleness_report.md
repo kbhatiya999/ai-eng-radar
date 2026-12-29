@@ -1,9 +1,5 @@
 # Staleness & Deprecation Audit
 
-> Generated on `2026-12-29T00:53:29.308275Z` — **1** item(s) need attention.
+> Generated on `2026-12-29T08:45:59.878876Z` — **0** item(s) need attention.
 
-## Automation Drift (Human Action Needed in Antigravity Web)
-
-| Automation | File | Git Version | Deployed | Status | Schedule |
-| :--- | :--- | :---: | :---: | :--- | :--- |
-| `daily-pulse` | `05-meta/automations/daily-pulse.md` | `v1` | `v0` | ACTIVE | Every day at 09:00 IST |
+All active playbook docs are within TTL, zero tracked deprecated references, and all automation specs are in sync.
