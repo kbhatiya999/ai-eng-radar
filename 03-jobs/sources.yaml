@@ -23,8 +23,6 @@ greenhouse_boards:
     board: vercel
   - name: Razorpay
     board: razorpaysoftwareprivatelimited
-  - name: Enterpret
-    board: enterpret
   - name: Prodigal
     board: prodigal
   - name: Karya

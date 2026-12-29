@@ -7,7 +7,7 @@ schedule: "Every Sunday at 16:00 IST"
 cron: "0 16 * * 0"
 timezone: "Asia/Kolkata"
 version: 3
-deployed_version: 0
+deployed_version: 3
 status: ACTIVE
 category: automation-spec
 ttl_days: 90

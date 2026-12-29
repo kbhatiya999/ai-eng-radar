@@ -19,6 +19,7 @@ last_reviewed: "2026-12-29"
 | `google-gemini/deprecated-generative-ai-python` | GitHub Repo / SDK | 2026-12-28 | **DROPPED** | EOL since Nov 2025. Replaced by `googleapis/python-genai` (`google-genai`). |
 | `mlabonne/llm-course` | GitHub Repo | 2026-12-29 | **DROPPED** | Last pushed `2026-02-05` (326d inactive, no formal releases). Superseded by actively maintained `rohitg00/ai-engineering-from-scratch` (pushed `2026-12-28`) and official cookbooks. |
 | `OpenAI News` RSS | Feed | 2026-12-29 | **REPLACED** | Mixed creative/PR announcements (*"Animating worlds"*, office openings) with dev updates. Replaced by `OpenAI Developer Blog` mirror (`Olshansk/rss-feeds/main/feeds/feed_openai_developer.xml`). |
+| `Greenhouse:Enterpret` | Job Board | 2026-12-29 | **DROPPED** | `boards-api.greenhouse.io/v1/boards/enterpret/jobs` returned `HTTP 404` on live verification during PR #1 review. |
 
 ---
 
@@ -31,8 +32,8 @@ last_reviewed: "2026-12-29"
 | `Himalayas` & `Remotive` | Job APIs | 2026-12-28 | `0` matched roles on run 1 (20 / 10 postings). Re-check next run. |
 | `Claude Blog` mirror | Feed | 2026-12-29 | Captures `claude.dev` playbooks alongside some marketing/customer posts. Watch signal-to-noise vs `Anthropic Engineering Blog`. |
 | `a2ui-project/a2ui` | GitHub Repo | 2026-12-29 | `RISING` Apache-2.0 generative UI protocol (20.5k stars, pushed `2026-12-28`). Watch adoption alongside AG-UI & MCP Apps; don't overwrite baseline until `CANONICAL`. |
-| New Greenhouse boards (`enterpret`, `prodigal`, `karya`, `emergenceai`, `gitlab`) | Job Boards | 2026-12-29 | Verified live India AI Engineering postings via search. Check `source_stats` yield on next `weekly-radar` sensor run and prune `0`-yield boards after 2 runs. |
-| New Ashby boards (`openai`, `sarvam`, `outmarket`, `applied`, `metaforms`) | Job Boards | 2026-12-29 | First Ashby integration (verified live India AI postings at OpenAI, Sarvam, Outmarket, Applied Intuition, Metaforms). Verify API fetch & hit counts on next sensor run. |
+| New Greenhouse boards (`prodigal`, `karya`, `emergenceai`, `gitlab`) | Job Boards | 2026-12-29 | Live HTTP `200` verified during PR #1 review. Watch `source_stats` yield and prune `0`-yield boards after 2 runs. |
+| New Ashby boards (`openai`, `sarvam`, `outmarket`, `applied`, `metaforms`) | Job Boards | 2026-12-29 | Live HTTP `200` verified during PR #1 review. Check `source_stats` yield across next runs. |
 
 ---
 

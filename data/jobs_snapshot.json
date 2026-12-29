@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T23:50:19.644944Z",
-  "raw_count": 1874,
+  "generated_at": "2026-12-29T00:37:24.736018Z",
+  "raw_count": 3362,
   "matched_jobs": [
     {
       "source": "Greenhouse:Databricks",
@@ -25,6 +25,139 @@
         "langgraph",
         "observability",
         "tracing"
+      ]
+    },
+    {
+      "source": "Greenhouse:Prodigal",
+      "company": "Prodigal",
+      "title": "Applied AI Engineer",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/prodigal/jobs/5073194007",
+      "score": 95,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "typescript",
+        "evaluation",
+        "agents",
+        "agentic",
+        "guardrails",
+        "streaming",
+        "latency"
+      ],
+      "gap_skills": [
+        "evaluation",
+        "agents",
+        "agentic",
+        "guardrails",
+        "streaming"
+      ]
+    },
+    {
+      "source": "Greenhouse:Emergence AI",
+      "company": "Emergence AI",
+      "title": "Senior AI Engineer",
+      "location": "Bengaluru, India",
+      "url": "https://job-boards.greenhouse.io/emergenceai/jobs/4514510009",
+      "score": 95,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "typescript",
+        "evaluation",
+        "rag",
+        "agents",
+        "agentic",
+        "tool calling",
+        "claude",
+        "observability",
+        "tracing"
+      ],
+      "gap_skills": [
+        "evaluation",
+        "rag",
+        "agents",
+        "agentic",
+        "tool calling"
+      ]
+    },
+    {
+      "source": "Ashby:OpenAI",
+      "company": "OpenAI",
+      "title": "Applied AI Engineer",
+      "location": "Delhi, India; Mumbai, India; Bangalore - Remote",
+      "url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a",
+      "score": 95,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "typescript",
+        "evaluation",
+        "retrieval",
+        "agents",
+        "openai",
+        "observability",
+        "latency"
+      ],
+      "gap_skills": [
+        "evaluation",
+        "retrieval",
+        "agents",
+        "openai",
+        "observability"
+      ]
+    },
+    {
+      "source": "Ashby:Metaforms",
+      "company": "Metaforms",
+      "title": "AI Engineer",
+      "location": "Bengaluru",
+      "url": "https://jobs.ashbyhq.com/metaforms/274f033c-5328-4a15-98e3-0c75effd3f3b",
+      "score": 95,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "typescript",
+        "evals",
+        "evaluation",
+        "agents",
+        "agentic",
+        "openai",
+        "anthropic",
+        "gemini",
+        "observability",
+        "tracing",
+        "langfuse",
+        "promptfoo"
+      ],
+      "gap_skills": [
+        "evals",
+        "evaluation",
+        "agents",
+        "agentic",
+        "openai"
+      ]
+    },
+    {
+      "source": "Ashby:OpenAI",
+      "company": "OpenAI",
+      "title": "Applied AI Architect",
+      "location": "Delhi, India; Mumbai, India; Bangalore - Remote",
+      "url": "https://jobs.ashbyhq.com/openai/28cd6fe2-4096-426b-8b08-52a66458e2c6",
+      "score": 87,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "evaluation",
+        "retrieval",
+        "agentic",
+        "openai"
+      ],
+      "gap_skills": [
+        "evaluation",
+        "retrieval",
+        "agentic",
+        "openai"
       ]
     },
     {
@@ -72,6 +205,30 @@
       ]
     },
     {
+      "source": "Greenhouse:Prodigal",
+      "company": "Prodigal",
+      "title": "Forward Deployed Engineer - AI Agents",
+      "location": "Bengaluru",
+      "url": "https://job-boards.greenhouse.io/prodigal/jobs/5260510007",
+      "score": 75,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "evaluation",
+        "rag",
+        "agents",
+        "guardrails",
+        "latency"
+      ],
+      "gap_skills": [
+        "evaluation",
+        "rag",
+        "agents",
+        "guardrails",
+        "latency"
+      ]
+    },
+    {
       "source": "Greenhouse:Anthropic",
       "company": "Anthropic",
       "title": "Applied AI Architect, Beneficial Deployment",
@@ -114,6 +271,82 @@
       ]
     },
     {
+      "source": "Greenhouse:Karya",
+      "company": "Karya",
+      "title": "AI Engineer",
+      "location": "Bangalore",
+      "url": "https://job-boards.greenhouse.io/karya/jobs/4048756008",
+      "score": 71,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "evaluation"
+      ],
+      "gap_skills": [
+        "evaluation"
+      ]
+    },
+    {
+      "source": "Ashby:OpenAI",
+      "company": "OpenAI",
+      "title": "Manager, Applied AI Architects (India)",
+      "location": "Delhi, India; Mumbai, India; Bangalore - Remote",
+      "url": "https://jobs.ashbyhq.com/openai/66421a9a-d7be-4a42-84a2-4aea105a45ee",
+      "score": 71,
+      "bucket": "Apply Now",
+      "skills": [
+        "evaluation",
+        "agentic",
+        "openai"
+      ],
+      "gap_skills": [
+        "evaluation",
+        "agentic",
+        "openai"
+      ]
+    },
+    {
+      "source": "Greenhouse:GitLab",
+      "company": "GitLab",
+      "title": "Staff Software Engineer, AI Engineering: Agent Foundations",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
+      "score": 67,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "evaluation",
+        "agents",
+        "langgraph",
+        "observability",
+        "latency"
+      ],
+      "gap_skills": [
+        "evaluation",
+        "agents",
+        "langgraph",
+        "observability",
+        "latency"
+      ]
+    },
+    {
+      "source": "Ashby:Outmarket AI",
+      "company": "Outmarket AI",
+      "title": "Full Stack AI Engineer",
+      "location": "Remote US; Remote India",
+      "url": "https://jobs.ashbyhq.com/outmarket/716e3319-1d72-4f8d-b5d9-efb9de1cf72f",
+      "score": 63,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "embeddings",
+        "postgres"
+      ],
+      "gap_skills": [
+        "embeddings"
+      ]
+    },
+    {
       "source": "Greenhouse:Databricks",
       "company": "Databricks",
       "title": "Forward Deployed Engineer (FDE) ",
@@ -138,25 +371,6 @@
       "title": "Senior Forward Deployed Engineer (Sr FDE)",
       "location": "Remote - India",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876680002",
-      "score": 59,
-      "bucket": "Stretch",
-      "skills": [
-        "python",
-        "typescript",
-        "evaluation",
-        "agents"
-      ],
-      "gap_skills": [
-        "evaluation",
-        "agents"
-      ]
-    },
-    {
-      "source": "Greenhouse:Databricks",
-      "company": "Databricks",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Public Sector ",
-      "location": "Alabama; Chicago, Illinois; Columbus, Ohio; Connecticut; Florida; Indiana; Maryland; New Jersey; Remote - Arizona; Remote - California; Remote - Colorado; Remote - Georgia; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - North Carolina; Remote - Ohio; Remote - Pennsylvania; Remote - Texas; Remote - Virginia; Remote - Washington D.C.; San Diego, California; South Carolina",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8657488002",
       "score": 59,
       "bucket": "Stretch",
       "skills": [
@@ -206,6 +420,17 @@
         "mcp",
         "guardrails"
       ]
+    },
+    {
+      "source": "Ashby:Outmarket AI",
+      "company": "Outmarket AI",
+      "title": "Front End AI Engineer",
+      "location": "Remote India",
+      "url": "https://jobs.ashbyhq.com/outmarket/80670027-3c1e-478c-ab2c-590be7194330",
+      "score": 55,
+      "bucket": "Stretch",
+      "skills": [],
+      "gap_skills": []
     },
     {
       "source": "Greenhouse:Databricks",
@@ -258,63 +483,63 @@
   "top_skills": [
     [
       "python",
-      9
+      17
     ],
     [
       "agents",
-      9
+      14
     ],
     [
       "evaluation",
+      14
+    ],
+    [
+      "typescript",
+      7
+    ],
+    [
+      "agentic",
       6
     ],
     [
       "anthropic",
+      6
+    ],
+    [
+      "observability",
       5
     ],
     [
       "claude",
+      5
+    ],
+    [
+      "latency",
       4
     ],
     [
-      "typescript",
+      "openai",
       4
     ],
     [
       "evals",
-      3
-    ],
-    [
-      "ci/cd",
-      2
-    ],
-    [
-      "agentic",
-      1
-    ],
-    [
-      "langgraph",
-      1
-    ],
-    [
-      "observability",
-      1
+      4
     ],
     [
       "tracing",
-      1
-    ],
-    [
-      "rag",
-      1
-    ],
-    [
-      "mcp",
-      1
+      3
     ],
     [
       "guardrails",
-      1
+      3
+    ],
+    [
+      "rag",
+      3
+    ],
+    [
+      "langgraph",
+      2
     ]
   ],
   "source_stats": [
@@ -345,7 +570,7 @@
     {
       "source": "Greenhouse:Databricks",
       "raw_count": 701,
-      "matched_count": 8,
+      "matched_count": 7,
       "error": null
     },
     {
@@ -358,6 +583,60 @@
       "source": "Greenhouse:Razorpay",
       "raw_count": 24,
       "matched_count": 0,
+      "error": null
+    },
+    {
+      "source": "Greenhouse:Prodigal",
+      "raw_count": 9,
+      "matched_count": 2,
+      "error": null
+    },
+    {
+      "source": "Greenhouse:Karya",
+      "raw_count": 35,
+      "matched_count": 1,
+      "error": null
+    },
+    {
+      "source": "Greenhouse:Emergence AI",
+      "raw_count": 18,
+      "matched_count": 1,
+      "error": null
+    },
+    {
+      "source": "Greenhouse:GitLab",
+      "raw_count": 244,
+      "matched_count": 1,
+      "error": null
+    },
+    {
+      "source": "Ashby:OpenAI",
+      "raw_count": 874,
+      "matched_count": 3,
+      "error": null
+    },
+    {
+      "source": "Ashby:Sarvam",
+      "raw_count": 50,
+      "matched_count": 0,
+      "error": null
+    },
+    {
+      "source": "Ashby:Outmarket AI",
+      "raw_count": 20,
+      "matched_count": 2,
+      "error": null
+    },
+    {
+      "source": "Ashby:Applied Intuition",
+      "raw_count": 234,
+      "matched_count": 0,
+      "error": null
+    },
+    {
+      "source": "Ashby:Metaforms",
+      "raw_count": 4,
+      "matched_count": 1,
       "error": null
     }
   ]
