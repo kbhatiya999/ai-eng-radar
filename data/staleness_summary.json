@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:07:11.068433Z",
+  "generated_at": "2026-12-29T00:12:13.987051Z",
   "total_issues": 2,
   "overdue_docs": [],
   "missing_frontmatter": [],
@@ -16,7 +16,7 @@
     {
       "id": "weekly-radar",
       "file": "05-meta/automations/weekly-radar.md",
-      "version": 2,
+      "version": 3,
       "deployed_version": 0,
       "status": "ACTIVE",
       "schedule": "Every Sunday at 16:00 IST"

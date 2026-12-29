@@ -5,9 +5,11 @@ Instructions for AI coding agents and **Antigravity Cloud Automations** working 
 ## Purpose
 This repository is a **self-improving, diff-and-deprecate** living playbook for a developer upgrading out of older/AI-vibe-coding habits into owning modern software engineering and transitioning into an Applied AI Engineer role.
 
-## Architecture: Dumb Sensors + Smart Self-Improving Brain
-- **GitHub Actions (`.github/workflows/`)** = silent, free raw-sensor collector (`fetch_radar.py`, `fetch_jobs.py`, `audit_staleness.py`).
-- **Antigravity Cloud Automations (`05-meta/automation-prompts.md`)** = reasoning, soft-obsolescence judgment, source curation, and repo reorganization.
+## Architecture: One System (Antigravity Cloud Automations + Python Sensors)
+No GitHub Actions. Everything runs through **Antigravity Cloud Automations** (`05-meta/automations/`), which invoke the 3 deterministic helper scripts directly:
+- `scripts/fetch_radar.py` — repo releases/archivals + RSS/Atom `feed_stats`
+- `scripts/fetch_jobs.py` — India/Remote-Global job scoring + `source_stats`
+- `scripts/audit_staleness.py` — TTL expiry, deprecated patterns & `automation_drift`
 
 ## You Are Explicitly Authorized to Self-Improve
 You are **not** locked to the initial folder layout or source lists. Read [`05-meta/relevance-rubric.md`](./05-meta/relevance-rubric.md) first. You may freely propose via Pull Request:

@@ -19,31 +19,16 @@ So I built this repo to force a different system on myself:
 
 ---
 
-<!-- RADAR:START -->
-**Last Updated:** `2026-12-29` (W53) · **Staleness Flags:** `2` · **Matched Roles:** `13`
+## How It Runs (One System — No GitHub Actions)
 
-### This Week's Focus (Capped)
+Everything runs through **two Antigravity Cloud Automations** (`antigravity.google.com/remote/sidecars`), backed by 3 deterministic Python sensor scripts:
 
-- **[T1 Release]** [`ag-ui-protocol/ag-ui` `release/2026-12-28`](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release/2026-12-28) — skim breaking changes only (both).
-- **[T1 Release]** [`modelcontextprotocol/servers` `v2.10.0`](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0) — skim breaking changes only (ai-engineer).
-- **[T1 Release]** [`openai/openai-agents-python` `v0.30.0`](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) — skim breaking changes only (ai-engineer).
+| Automation | Source Spec | Schedule (`Asia/Kolkata`) | What It Does |
+| :--- | :--- | :--- | :--- |
+| **Daily High-Signal Job & Alert Pulse** | [05-meta/automations/daily-pulse.md](./05-meta/automations/daily-pulse.md) | Daily, 9:00 AM IST | Low-noise check: only new `Apply Now` jobs, urgent breaking changes, or drift/To-Dos (otherwise 3-line quiet-day note). |
+| **Weekly AI Eng Radar & Coach** | [05-meta/automations/weekly-radar.md](./05-meta/automations/weekly-radar.md) | Sundays, 4:00 PM IST | Runs the 3 sensor scripts, searches primary sources for **soft obsolescence & shifts**, prunes/adds sources, opens one PR, and outputs the capped weekly brief (+ **1st-Sunday deep prune & restructure**). |
 
-**This Week's Naked Drill:** Write a 1-page spec BEFORE opening Claude
-
-**Top Repeating JD Skills:** `python` (9), `agents` (9)
-
-→ Read full capped brief: [data/weekly_brief.md](./data/weekly_brief.md) | Live repo diff: [04-radar/upstream-diff.md](./04-radar/upstream-diff.md)
-<!-- RADAR:END -->
-
----
-
-## How to Use This Repo (30 Minutes / Week)
-
-1. **Check [05-meta/todo.md](./05-meta/todo.md)** first — only if an automation needs something from you outside Git (e.g., updating a Cloud Automation prompt/schedule in Antigravity Web).
-2. **Read the weekly brief** from your **Antigravity Cloud Automation** (Sundays 4:00 PM IST; raw snapshot also saved in [data/weekly_brief.md](./data/weekly_brief.md)).
-   - Strictly capped: max **3** actions · **2** habit swaps · **1** hype item to ignore · **5** best-fit jobs · **1** "Explain / Build It Naked" drill.
-3. **Do the 15–20 minute naked drill** with no AI writing the core logic — build real ownership, not borrowed confidence.
-4. **Close the tab and build.** Don't read raw changelogs every day.
+> **Self-improving loop:** Each automation can edit `05-meta/automations/<id>.md` (bumping `version` while leaving `deployed_version` unchanged). `scripts/audit_staleness.py` flags drift automatically, and anything needing your hands outside Git lands in [05-meta/todo.md](./05-meta/todo.md).
 
 ---
 
@@ -56,39 +41,24 @@ So I built this repo to force a different system on myself:
 | [02-swaps/stop-doing.md](./02-swaps/stop-doing.md) | Explicit **Old Habit / Fading Approach / Deprecated API → New Canonical Way** table |
 | [02-swaps/ignore-list.md](./02-swaps/ignore-list.md) | Anti-FOMO list of hyped distractions you can safely skip |
 | [03-jobs/criteria.md](./03-jobs/criteria.md) | India + Remote-Global role rubric & honest interview readiness gate |
-| [03-jobs/market-signals.md](./03-jobs/market-signals.md) | Auto-updated top repeating JD skills, best-fit jobs & **Source Signal Yield** |
-| [04-radar/sources.yaml](./04-radar/sources.yaml) | Verified Tier 1/2/3 official specs, SDKs, practitioners, living repos, and deprecated pattern watch list |
-| [04-radar/upstream-diff.md](./04-radar/upstream-diff.md) | Auto-updated release/archive/activity diff & **Feed Health** across tracked sources |
-| [05-meta/relevance-rubric.md](./05-meta/relevance-rubric.md) | Judgment rubric for **soft obsolescence** (`RISING` / `CANONICAL` / `FADING` / `DEPRECATED`), source pruning & repo self-reorganization |
+| [03-jobs/market-signals.md](./03-jobs/market-signals.md) | Top repeating JD skills, best-fit jobs & **Source Signal Yield** |
+| [04-radar/sources.yaml](./04-radar/sources.yaml) | Verified Tier 1/2/3 specs, SDKs, practitioners, living repos & deprecated watch list |
+| [04-radar/upstream-diff.md](./04-radar/upstream-diff.md) | Release/archive/activity diff & **Feed Health** |
+| [05-meta/automations/](./05-meta/automations/) | **Single source of truth** for Cloud Automations (`version` vs `deployed_version` drift tracked) |
+| [05-meta/relevance-rubric.md](./05-meta/relevance-rubric.md) | Rubric for **soft obsolescence**, source pruning & repo self-reorganization |
 | [05-meta/source-ledger.md](./05-meta/source-ledger.md) | Memory of kept, watched, and dropped sources across stateless runs |
-| [05-meta/evolution-log.md](./05-meta/evolution-log.md) | Log of how the repo improves its own structure, sources, and scripts |
-| [05-meta/todo.md](./05-meta/todo.md) | Action items that require your hands outside Git (UI prompts/schedules/secrets) |
-| [05-meta/automations/](./05-meta/automations/) | **Versioned source of truth** for Antigravity Cloud Automations (`version` vs `deployed_version` drift tracked automatically) |
-| [05-meta/automation-prompts.md](./05-meta/automation-prompts.md) | Index & sync guide for `05-meta/automations/` |
+| [05-meta/evolution-log.md](./05-meta/evolution-log.md) | Log of how the repo improves itself |
+| [05-meta/todo.md](./05-meta/todo.md) | Action items requiring your hands outside Git |
 | [config/weekly-policy.json](./config/weekly-policy.json) | Hard caps, TTL rules, job scoring weights, and promotion gate |
 | [AGENTS.md](./AGENTS.md) | Self-improving agent contract + protected invariants |
 
 ---
 
-## How Automation Works (Silent Sensors + Self-Improving Brain)
-
-GitHub Actions alone cannot judge *soft obsolescence* ("nothing officially killed X, the industry just moved on to Y"). So the work is split cleanly:
-
-1. **Silent Sensors — GitHub Actions (free, deterministic, no issue spam)**
-   - **[`.github/workflows/weekly-brief.yml`](./.github/workflows/weekly-brief.yml)** (Sundays 10:00 UTC / 3:30 PM IST): refreshes repo/feed telemetry (`feed_stats`), live India/Remote-India job telemetry (`source_stats`), TTL checks, and dashboard metrics silently.
-   - **[`.github/workflows/monthly-prune.yml`](./.github/workflows/monthly-prune.yml)** (1st of month, 09:00 UTC / 2:30 PM IST): refreshes `data/staleness_report.md` silently to feed the 1st-Sunday deep prune.
-2. **Self-Improving Brain — Antigravity Cloud Automations (Gemini Pro)**
-   - Runs **daily** (low-noise pulse) and **weekly** (Sundays 4:00 PM IST, with a 1st-Sunday deep prune), using the versioned specs in [05-meta/automations/](./05-meta/automations/) (indexed at [05-meta/automation-prompts.md](./05-meta/automation-prompts.md)).
-   - Reads raw telemetry + searches primary sources for **real market shifts**, drops dead/low-yield sources, adds stronger ones, reorganizes folders/scripts via PR, updates [05-meta/source-ledger.md](./05-meta/source-ledger.md) & [05-meta/evolution-log.md](./05-meta/evolution-log.md), and drops any UI/account action into [05-meta/todo.md](./05-meta/todo.md).
-
----
-
-## Run Locally
+## Run Sensors Manually
 
 ```bash
 pip install -r scripts/requirements.txt
 python3 scripts/fetch_radar.py
 python3 scripts/fetch_jobs.py
 python3 scripts/audit_staleness.py
-python3 scripts/build_weekly_brief.py
 ```
