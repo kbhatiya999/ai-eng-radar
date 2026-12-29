@@ -7,25 +7,25 @@ last_reviewed: "2026-12-29"
 
 # Live Job Market Signals
 
-> Auto-generated on `2026-12-29T00:37:24.736018Z` from [03-jobs/sources.yaml](./sources.yaml).  
-> Scanned **3362** live postings → **23** matched target role & region rules.
+> Auto-generated on `2026-12-29T00:53:28.506952Z` from [03-jobs/sources.yaml](./sources.yaml).  
+> Scanned **2985** live postings → **28** matched target role & region rules.
 
 ## Top Repeating Skills in Matching JDs
 
 | Skill | Mentions | Share of Matched JDs |
 | :--- | ---: | ---: |
-| `python` | 17 | 74% |
-| `agents` | 14 | 61% |
-| `evaluation` | 14 | 61% |
-| `typescript` | 7 | 30% |
-| `agentic` | 6 | 26% |
-| `anthropic` | 6 | 26% |
-| `observability` | 5 | 22% |
-| `claude` | 5 | 22% |
-| `latency` | 4 | 17% |
-| `openai` | 4 | 17% |
-| `evals` | 4 | 17% |
-| `tracing` | 3 | 13% |
+| `python` | 20 | 71% |
+| `agents` | 16 | 57% |
+| `evaluation` | 14 | 50% |
+| `agentic` | 8 | 29% |
+| `typescript` | 7 | 25% |
+| `claude` | 7 | 25% |
+| `observability` | 6 | 21% |
+| `anthropic` | 6 | 21% |
+| `latency` | 5 | 18% |
+| `evals` | 5 | 18% |
+| `retrieval` | 4 | 14% |
+| `openai` | 4 | 14% |
 
 ## Best-Fit Roles (Capped at Top 5)
 
@@ -42,18 +42,16 @@ last_reviewed: "2026-12-29"
 | Source | Raw Postings | Matched Roles | Status |
 | :--- | ---: | ---: | :--- |
 | `Greenhouse:Databricks` | 701 | 7 | OK |
-| `Greenhouse:Anthropic` | 738 | 5 | OK |
+| `Greenhouse:Anthropic` | 737 | 5 | OK |
 | `Ashby:OpenAI` | 874 | 3 | OK |
+| `Ashby:Lyric` | 23 | 3 | OK |
 | `Ashby:Outmarket AI` | 20 | 2 | OK |
+| `Ashby:Certa` | 12 | 2 | OK |
 | `Greenhouse:Prodigal` | 9 | 2 | OK |
 | `Greenhouse:GitLab` | 244 | 1 | OK |
 | `Greenhouse:Karya` | 35 | 1 | OK |
 | `Greenhouse:Emergence AI` | 18 | 1 | OK |
 | `Ashby:Metaforms` | 4 | 1 | OK |
-| `Arbeitnow` | 300 | 0 | LOW YIELD |
 | `Ashby:Applied Intuition` | 234 | 0 | LOW YIELD |
-| `Greenhouse:Vercel` | 81 | 0 | LOW YIELD |
 | `Ashby:Sarvam` | 50 | 0 | LOW YIELD |
 | `Greenhouse:Razorpay` | 24 | 0 | LOW YIELD |
-| `Himalayas` | 20 | 0 | LOW YIELD |
-| `Remotive` | 10 | 0 | LOW YIELD |

@@ -1,6 +1,6 @@
 # Staleness & Deprecation Audit
 
-> Generated on `2026-12-29T00:37:37.073101Z` — **1** item(s) need attention.
+> Generated on `2026-12-29T00:53:29.308275Z` — **1** item(s) need attention.
 
 ## Automation Drift (Human Action Needed in Antigravity Web)
 

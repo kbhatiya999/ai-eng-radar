@@ -2,16 +2,7 @@
 
 verified_at: "2026-12-29"
 
-public_apis:
-  - name: Himalayas
-    type: himalayas
-    url: https://himalayas.app/jobs/api?limit=50
-  - name: Remotive
-    type: remotive
-    url: https://remotive.com/api/remote-jobs?search=ai+engineer&limit=50
-  - name: Arbeitnow
-    type: arbeitnow
-    url: https://www.arbeitnow.com/api/job-board-api
+public_apis: []
 
 # Direct company Greenhouse public JSON boards (strong signal for real AI Engineering JDs)
 greenhouse_boards:
@@ -19,8 +10,6 @@ greenhouse_boards:
     board: anthropic
   - name: Databricks
     board: databricks
-  - name: Vercel
-    board: vercel
   - name: Razorpay
     board: razorpaysoftwareprivatelimited
   - name: Prodigal
@@ -44,3 +33,7 @@ ashby_boards:
     board: applied
   - name: Metaforms
     board: metaforms
+  - name: Lyric
+    board: lyric
+  - name: Certa
+    board: certa
