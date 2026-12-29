@@ -243,9 +243,9 @@ def score_job(job: dict[str, Any], policy: dict[str, Any]) -> dict[str, Any] | N
     if "python" in skills or "typescript" in skills:
         score += 8
 
-    # Mild penalty for staff/principal/director while transitioning
-    if any(lvl in title_low for lvl in ("staff", "principal", "director", "head of", "vp ")):
-        score -= 20
+    # Penalty for staff/principal/director/manager while transitioning to owning IC AI Engineer
+    if any(lvl in title_low for lvl in ("staff", "principal", "director", "head of", "vp ", "manager", "mgr")):
+        score -= 25
 
     score = max(0, min(100, score))
     if score >= scoring["apply_now_threshold"]:

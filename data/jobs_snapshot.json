@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T00:37:24.736018Z",
-  "raw_count": 3362,
+  "generated_at": "2026-12-29T00:53:28.506952Z",
+  "raw_count": 2985,
   "matched_jobs": [
     {
       "source": "Greenhouse:Databricks",
@@ -136,6 +136,34 @@
         "agents",
         "agentic",
         "openai"
+      ]
+    },
+    {
+      "source": "Ashby:Certa",
+      "company": "Certa",
+      "title": "AI Engineer",
+      "location": "India",
+      "url": "https://jobs.ashbyhq.com/certa/da4d5879-d94d-4f8c-ada4-24bd955520e3",
+      "score": 95,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "evals",
+        "retrieval",
+        "agents",
+        "mcp",
+        "langgraph",
+        "claude",
+        "observability",
+        "latency",
+        "caching"
+      ],
+      "gap_skills": [
+        "evals",
+        "retrieval",
+        "agents",
+        "mcp",
+        "langgraph"
       ]
     },
     {
@@ -287,46 +315,22 @@
       ]
     },
     {
-      "source": "Ashby:OpenAI",
-      "company": "OpenAI",
-      "title": "Manager, Applied AI Architects (India)",
-      "location": "Delhi, India; Mumbai, India; Bangalore - Remote",
-      "url": "https://jobs.ashbyhq.com/openai/66421a9a-d7be-4a42-84a2-4aea105a45ee",
+      "source": "Ashby:Lyric",
+      "company": "Lyric",
+      "title": "Applied AI Engineer ",
+      "location": "Bengaluru",
+      "url": "https://jobs.ashbyhq.com/lyric/07f709d6-f763-4b19-a246-2cb92e144314",
       "score": 71,
       "bucket": "Apply Now",
       "skills": [
-        "evaluation",
+        "agents",
         "agentic",
-        "openai"
+        "claude"
       ],
       "gap_skills": [
-        "evaluation",
+        "agents",
         "agentic",
-        "openai"
-      ]
-    },
-    {
-      "source": "Greenhouse:GitLab",
-      "company": "GitLab",
-      "title": "Staff Software Engineer, AI Engineering: Agent Foundations",
-      "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
-      "score": 67,
-      "bucket": "Apply Now",
-      "skills": [
-        "python",
-        "evaluation",
-        "agents",
-        "langgraph",
-        "observability",
-        "latency"
-      ],
-      "gap_skills": [
-        "evaluation",
-        "agents",
-        "langgraph",
-        "observability",
-        "latency"
+        "claude"
       ]
     },
     {
@@ -344,6 +348,30 @@
       ],
       "gap_skills": [
         "embeddings"
+      ]
+    },
+    {
+      "source": "Greenhouse:GitLab",
+      "company": "GitLab",
+      "title": "Staff Software Engineer, AI Engineering: Agent Foundations",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
+      "score": 62,
+      "bucket": "Apply Now",
+      "skills": [
+        "python",
+        "evaluation",
+        "agents",
+        "langgraph",
+        "observability",
+        "latency"
+      ],
+      "gap_skills": [
+        "evaluation",
+        "agents",
+        "langgraph",
+        "observability",
+        "latency"
       ]
     },
     {
@@ -400,12 +428,55 @@
       ]
     },
     {
+      "source": "Ashby:Outmarket AI",
+      "company": "Outmarket AI",
+      "title": "Front End AI Engineer",
+      "location": "Remote India",
+      "url": "https://jobs.ashbyhq.com/outmarket/80670027-3c1e-478c-ab2c-590be7194330",
+      "score": 55,
+      "bucket": "Stretch",
+      "skills": [],
+      "gap_skills": []
+    },
+    {
+      "source": "Ashby:Lyric",
+      "company": "Lyric",
+      "title": "Forward Deployed Supply Chain Engineer (India)",
+      "location": "Bengaluru; BLR/Chennai/Pune",
+      "url": "https://jobs.ashbyhq.com/lyric/1a74c273-85db-4127-9a90-77773bc69c03",
+      "score": 51,
+      "bucket": "Stretch",
+      "skills": [
+        "python",
+        "agentic"
+      ],
+      "gap_skills": [
+        "agentic"
+      ]
+    },
+    {
+      "source": "Ashby:Certa",
+      "company": "Certa",
+      "title": "Forward Deployed Engineer",
+      "location": "India",
+      "url": "https://jobs.ashbyhq.com/certa/0b101c4d-6e2e-4711-9a70-6302d0c094e1",
+      "score": 51,
+      "bucket": "Stretch",
+      "skills": [
+        "python",
+        "retrieval"
+      ],
+      "gap_skills": [
+        "retrieval"
+      ]
+    },
+    {
       "source": "Greenhouse:Databricks",
       "company": "Databricks",
       "title": "Staff Forward Deployed Engineer",
       "location": "Remote - India",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8530855002",
-      "score": 55,
+      "score": 50,
       "bucket": "Stretch",
       "skills": [
         "python",
@@ -422,12 +493,31 @@
       ]
     },
     {
-      "source": "Ashby:Outmarket AI",
-      "company": "Outmarket AI",
-      "title": "Front End AI Engineer",
-      "location": "Remote India",
-      "url": "https://jobs.ashbyhq.com/outmarket/80670027-3c1e-478c-ab2c-590be7194330",
-      "score": 55,
+      "source": "Ashby:OpenAI",
+      "company": "OpenAI",
+      "title": "Manager, Applied AI Architects (India)",
+      "location": "Delhi, India; Mumbai, India; Bangalore - Remote",
+      "url": "https://jobs.ashbyhq.com/openai/66421a9a-d7be-4a42-84a2-4aea105a45ee",
+      "score": 46,
+      "bucket": "Stretch",
+      "skills": [
+        "evaluation",
+        "agentic",
+        "openai"
+      ],
+      "gap_skills": [
+        "evaluation",
+        "agentic",
+        "openai"
+      ]
+    },
+    {
+      "source": "Ashby:Lyric",
+      "company": "Lyric",
+      "title": "Forward Deployed Solution Strategist (India)",
+      "location": "India; Bangalore",
+      "url": "https://jobs.ashbyhq.com/lyric/3a920de5-a2c8-44b3-aff7-ce444a51b495",
+      "score": 35,
       "bucket": "Stretch",
       "skills": [],
       "gap_skills": []
@@ -438,8 +528,8 @@
       "title": "Sr Manager - FDE (Forward Deployed Engineering)",
       "location": "Remote - India",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002",
-      "score": 51,
-      "bucket": "Stretch",
+      "score": 26,
+      "bucket": "Skip",
       "skills": [
         "python",
         "typescript",
@@ -455,8 +545,8 @@
       "title": "Manager - FDE (Forward Deployed Engineering)",
       "location": "Remote - India",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8503068002",
-      "score": 43,
-      "bucket": "Stretch",
+      "score": 18,
+      "bucket": "Skip",
       "skills": [
         "agents"
       ],
@@ -470,8 +560,8 @@
       "title": "Manager/Sr. Manager, AI Forward Deployed Engineering",
       "location": "Bengaluru, India",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8630019002",
-      "score": 43,
-      "bucket": "Stretch",
+      "score": 18,
+      "bucket": "Skip",
       "skills": [
         "agents"
       ],
@@ -483,22 +573,30 @@
   "top_skills": [
     [
       "python",
-      17
+      20
     ],
     [
       "agents",
-      14
+      16
     ],
     [
       "evaluation",
       14
     ],
     [
+      "agentic",
+      8
+    ],
+    [
       "typescript",
       7
     ],
     [
-      "agentic",
+      "claude",
+      7
+    ],
+    [
+      "observability",
       6
     ],
     [
@@ -506,15 +604,15 @@
       6
     ],
     [
-      "observability",
-      5
-    ],
-    [
-      "claude",
-      5
-    ],
-    [
       "latency",
+      5
+    ],
+    [
+      "evals",
+      5
+    ],
+    [
+      "retrieval",
       4
     ],
     [
@@ -522,8 +620,8 @@
       4
     ],
     [
-      "evals",
-      4
+      "langgraph",
+      3
     ],
     [
       "tracing",
@@ -532,38 +630,12 @@
     [
       "guardrails",
       3
-    ],
-    [
-      "rag",
-      3
-    ],
-    [
-      "langgraph",
-      2
     ]
   ],
   "source_stats": [
     {
-      "source": "Himalayas",
-      "raw_count": 20,
-      "matched_count": 0,
-      "error": null
-    },
-    {
-      "source": "Remotive",
-      "raw_count": 10,
-      "matched_count": 0,
-      "error": null
-    },
-    {
-      "source": "Arbeitnow",
-      "raw_count": 300,
-      "matched_count": 0,
-      "error": null
-    },
-    {
       "source": "Greenhouse:Anthropic",
-      "raw_count": 738,
+      "raw_count": 737,
       "matched_count": 5,
       "error": null
     },
@@ -571,12 +643,6 @@
       "source": "Greenhouse:Databricks",
       "raw_count": 701,
       "matched_count": 7,
-      "error": null
-    },
-    {
-      "source": "Greenhouse:Vercel",
-      "raw_count": 81,
-      "matched_count": 0,
       "error": null
     },
     {
@@ -637,6 +703,18 @@
       "source": "Ashby:Metaforms",
       "raw_count": 4,
       "matched_count": 1,
+      "error": null
+    },
+    {
+      "source": "Ashby:Lyric",
+      "raw_count": 23,
+      "matched_count": 3,
+      "error": null
+    },
+    {
+      "source": "Ashby:Certa",
+      "raw_count": 12,
+      "matched_count": 2,
       "error": null
     }
   ]

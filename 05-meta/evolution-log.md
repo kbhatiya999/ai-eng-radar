@@ -52,3 +52,16 @@ last_reviewed: "2026-12-29"
   4. Updated `01-baseline/ai-engineer.md`, `01-baseline/modern-dev.md`, and `02-swaps/stop-doing.md` with Dec 2026 primary-source shifts (deterministic harness vs prose `AGENTS.md`, unhobbling over-scaffolded agent harnesses, eval run-to-run variance & trace reading, MCP+A2A under LF AAIF).
   5. Removed dead sort in `scripts/fetch_radar.py`.
 - **How to evaluate next run:** Check `source_stats` + `feed_stats` after the next `weekly-radar` sensor run. Drop `Arbeitnow` (and any 0-yield boards after 2 runs), confirm `Ashby:*` parses cleanly with zero errors, verify `Indiana` role no longer matches, and evaluate `Claude Blog` noise ratio.
+
+## 2026-12-29 — v3.2: Decision APIs, Semantic Contracts, Job Board Pruning & Leadership Penalty
+- **Problems diagnosed:**
+  1. `Arbeitnow` (300), `Greenhouse:Vercel` (81), `Himalayas` (20), and `Remotive` (10) yielded `0` India/Global-Remote matches across consecutive runs (411 wasted raw postings/run).
+  2. `scripts/fetch_jobs.py` scored `Manager, Applied AI Architects (India)` (71) and `Staff Software Engineer, AI Engineering` (67) as `Apply Now` — contradicting `03-jobs/criteria.md`.
+  3. Both OpenAI (`POST /v1/decisions` GA) and Google (`gemini-decision-2` in A2UI) shipped **typed Decision APIs / decision models**, a durable shift absent from `01-baseline/ai-engineer.md` and `02-swaps/stop-doing.md`.
+  4. High-signal production architecture (`concept-first semantic contracts + AST-validated SQL + Remote MCP`) and coding-agent discipline (`goal+check, scoped self-checks, bot independence`) landed in Dec 21–22 primary sources.
+- **Changes made:**
+  1. Dropped `Arbeitnow`, `Himalayas`, `Remotive`, `Greenhouse:Vercel` and added verified HTTP 200 Ashby boards `Lyric` (`lyric`, Bengaluru Applied AI) and `Certa` (`certa`, India AI Engineer) in `03-jobs/sources.yaml`.
+  2. Updated `scripts/fetch_jobs.py` seniority penalty to `-25` and added `"manager"`/`"mgr"`.
+  3. Updated `01-baseline/ai-engineer.md`, `01-baseline/modern-dev.md`, and `02-swaps/stop-doing.md` with Decision APIs, semantic SQL contracts, MCP `2026-07-28` precision details (OAuth 2.1, Streamable HTTP, Mar 30 2027 next spec, validate tool args in handlers), and scoped agent checks / independent thinking.
+  4. Logged all source verdicts, `WebMCP` rising watch, and the `Google Developers Blog` missing-`pubDate` quirk in `05-meta/source-ledger.md`.
+- **How to evaluate next run:** Confirm `Lyric` + `Certa` appear in `source_stats` with active India matches, check whether `Staff`/`Manager` titles stay in `Stretch`, watch `Razorpay`/`Sarvam`/`Applied Intuition`, and track `WebMCP` & `a2ui` adoption.

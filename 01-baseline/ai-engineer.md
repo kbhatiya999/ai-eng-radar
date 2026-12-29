@@ -33,6 +33,7 @@ replaces: "2023-2024 prompt-only tutorials, RAG-demo-only guides, and pre-MCP ag
   - OpenAI Responses API / OpenAI Agents SDK
   - Google unified `google-genai` SDK / Google ADK
 - Master **structured outputs** (JSON Schema / Pydantic validation), **streaming**, **tool calling**, **timeouts/retries**, and **prompt caching** (huge cost/latency lever for multi-turn agents).
+- Know when to use a **typed Decision API / decision model** (e.g., [OpenAI Decisions API](https://developers.openai.com/api/docs/guides/decisions) `POST /v1/decisions` GA on `gpt-6-luna`, or Google's `gemini-decision-2` in [A2UI Dec 2026](https://developers.googleblog.com/using-decision-models-with-a2ui/)) for binary checks, closed-set routing, and rubric scores — ~10× faster and strictly bounded vs. generative JSON calls, still requiring labeled holdout thresholds.
 - **Build it naked:** Write one raw tool-calling loop (~60 lines) without any agent framework so you actually understand turns, tool errors, token limits, and stop conditions.
 
 ### Pillar 2 — Context, Memory & Retrieval (Your `jarvis-memory` Lens)
@@ -40,6 +41,7 @@ replaces: "2023-2024 prompt-only tutorials, RAG-demo-only guides, and pre-MCP ag
   - Bad chunking loses meaning → test chunk boundaries & metadata.
   - Pure vector search misses exact IDs/keywords → use **hybrid search** (BM25 + embeddings) + **reranking**.
   - Too much retrieved context hurts quality ("lost in the middle" / context rot) → measure recall and keep context tight.
+- For structured data, use **concept-first semantic contracts + AST-validated SQL** rather than dumping wide raw schemas into monolithic prompts ([Google ADK + MCP supply chain architecture, Dec 22 2026](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/)): pin snapshots, enforce `WHERE` rules, inject IAM tier from server-side session state (never selectable by the model), and keep exact math in Python/SQL.
 - Know the difference between:
   - **Working context** (current turn messages + active tool results)
   - **Session state** (conversation/task checkpoints)
@@ -50,7 +52,7 @@ Most interview confusion collapses once you see all three cleanly (both MCP and 
 
 | Protocol | What it connects | Key mental model |
 | :--- | :--- | :--- |
-| **MCP** (Model Context Protocol) | Agent ↔ **Tools & Data** | Standardized tool/resource interface. Spec revision **`2026-07-28`** made core **stateless request/response** with **OAuth 2.0 / OIDC** auth and versioned Apps/Tasks/Skills extensions (legacy Roots/Sampling/Logging deprecated). |
+| **MCP** (Model Context Protocol) | Agent ↔ **Tools & Data** | Standardized tool/resource interface (expose **one** governed semantic layer to both chat apps and IDE coding agents). Spec **`2026-07-28`** made core **stateless HTTP** (`server/discover`, per-request `_meta`, **OAuth 2.1** auth, Streamable HTTP replacing legacy HTTP+SSE; Roots/Sampling/Logging deprecated; next spec planned **Mar 30, 2027**). **Gotcha:** SDKs don't auto-validate tool args against your schema — validate inside handlers ([MCP Blog, Dec 17 2026](https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/)). |
 | **A2A** (Agent2Agent) | Agent ↔ **Other Agents** | Cross-framework/org delegation via **Agent Card**, **Message**, and **Task lifecycle** (`submitted → working → completed/failed`). Use when a collaborator is stateful & reasons, not just a single stateless function. |
 | **AG-UI** (Agent-User Interaction) | Agent Backend ↔ **Frontend UI** | Lightweight bi-directional event protocol syncing agent state, tool progress, streaming UI intents, and human-in-the-loop approvals. |
 

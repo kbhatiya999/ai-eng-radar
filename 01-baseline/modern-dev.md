@@ -35,10 +35,10 @@ Use this on **every real feature** (adapted from `AGENTS.md`, `github/spec-kit`,
 2. **Keep `AGENTS.md` short — enforce hard rules in the harness, not prose.**
    - Put *only* what the agent can't discover by reading the repo (build/test commands, hidden gotchas, decisions not in code). Prune stale model workarounds, folder maps, and `IMPORTANT`/`MUST` shouting whenever models upgrade ([Claude Code best practices, Dec 2026](https://code.claude.com/docs/en/best-practices)).
    - Zero-exception rules (*never read `.env`, always pass typecheck*) belong in **deterministic hooks, deny rules, sandboxes, and CI** — not repeated in prompt prose.
-3. **Ask for a plan first — interrupt bad assumptions early.**
-   - Reject plans that introduce unnecessary abstractions, new dependencies, or deprecated APIs.
-4. **Require executable proof before "done."**
-   - At least one automated test per requirement, plus typecheck/lint/build passing in CI or local command output.
+3. **Ask for a plan first — give the goal + scoring check, not rigid step recipes.**
+   - Interrupt bad assumptions early (unnecessary abstractions, new dependencies, deprecated APIs). When a measurable test/score exists, state the outcome & pass bar and let frontier models pick the implementation path ([claude.dev playbook, Dec 21 2026](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)).
+4. **Require executable proof — and scope how much checking to run.**
+   - At least one automated test per requirement, plus typecheck/lint/build passing. Newer models over-check and defer blindly to other bots by default: specify *"run changed tests once; full suite once at the end"* and *"think independently — don't blindly obey other agents"*.
 5. **Review diffs like a tech lead — not a cheerleader.**
    - Check security boundaries, error handling, state mutations, hidden side effects, and whether *you* can explain every file in 2 minutes.
 
