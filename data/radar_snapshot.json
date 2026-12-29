@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:50:19.902405Z",
+  "generated_at": "2026-12-29T00:37:25.000721Z",
   "repos": [
     {
       "repo": "modelcontextprotocol/modelcontextprotocol",
@@ -10,7 +10,7 @@
       "ok": true,
       "stars": 10034,
       "archived": false,
-      "pushed_at": "2026-12-28T23:45:55Z",
+      "pushed_at": "2026-12-29T00:18:56Z",
       "description": "Specification and\u00a0documentation for the Model Context Protocol",
       "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
       "latest_release": {
@@ -28,7 +28,7 @@
       "lens": "ai-engineer",
       "why": "Official MCP Python SDK (v2 tracks latest spec)",
       "ok": true,
-      "stars": 25306,
+      "stars": 25308,
       "archived": false,
       "pushed_at": "2026-12-23T10:42:02Z",
       "description": "The official Python SDK for Model Context Protocol servers and clients",
@@ -48,7 +48,7 @@
       "lens": "ai-engineer",
       "why": "Official MCP TypeScript SDK",
       "ok": true,
-      "stars": 14020,
+      "stars": 14019,
       "archived": false,
       "pushed_at": "2026-12-28T18:34:13Z",
       "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
@@ -68,7 +68,7 @@
       "lens": "ai-engineer",
       "why": "Reference MCP server implementations",
       "ok": true,
-      "stars": 93275,
+      "stars": 93277,
       "archived": false,
       "pushed_at": "2026-12-26T01:33:07Z",
       "description": "Model Context Protocol Reference Servers",
@@ -88,7 +88,7 @@
       "lens": "ai-engineer",
       "why": "Agent2Agent (A2A) open protocol spec (agent cards, task lifecycle)",
       "ok": true,
-      "stars": 27105,
+      "stars": 27106,
       "archived": false,
       "pushed_at": "2026-12-16T11:10:35Z",
       "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
@@ -181,7 +181,7 @@
       "lens": "ai-engineer",
       "why": "Official Claude recipes (context engineering, memory, tool use, evals)",
       "ok": true,
-      "stars": 56959,
+      "stars": 56960,
       "archived": false,
       "pushed_at": "2026-12-22T18:36:35Z",
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
@@ -194,7 +194,7 @@
       "lens": "modern-dev",
       "why": "Claude Code CLI releases & workflow changes",
       "ok": true,
-      "stars": 160818,
+      "stars": 160821,
       "archived": false,
       "pushed_at": "2026-12-28T18:44:18Z",
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
@@ -214,9 +214,9 @@
       "lens": "ai-engineer",
       "why": "OpenAI Agents SDK (Responses API era; replaces sunset Assistants API)",
       "ok": true,
-      "stars": 31638,
+      "stars": 31639,
       "archived": false,
-      "pushed_at": "2026-12-28T23:37:34Z",
+      "pushed_at": "2026-12-29T00:20:52Z",
       "description": "A lightweight, powerful framework for multi-agent workflows",
       "url": "https://github.com/openai/openai-agents-python",
       "latest_release": {
@@ -247,7 +247,7 @@
       "lens": "modern-dev",
       "why": "OpenAI Codex CLI releases & harness patterns",
       "ok": true,
-      "stars": 140437,
+      "stars": 140440,
       "archived": false,
       "pushed_at": "2026-12-28T18:09:12Z",
       "description": "Coding agent that runs in your terminal",
@@ -267,7 +267,7 @@
       "lens": "ai-engineer",
       "why": "Google Agent Development Kit (ADK) with MCP & A2A support",
       "ok": true,
-      "stars": 22869,
+      "stars": 22871,
       "archived": false,
       "pushed_at": "2026-12-28T23:11:40Z",
       "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
@@ -307,12 +307,11 @@
       "lens": "ai-engineer",
       "why": "Official Gemini API recipes and examples",
       "ok": true,
-      "stars": 18346,
+      "stars": 18345,
       "archived": false,
       "pushed_at": "2026-12-25T14:10:08Z",
       "description": "Examples and guides for using the Gemini API",
-      "url": "https://github.com/google-gemini/cookbook",
-      "release_error": "HTTP 403"
+      "url": "https://github.com/google-gemini/cookbook"
     },
     {
       "repo": "google-gemini/gemini-cli",
@@ -321,7 +320,7 @@
       "lens": "modern-dev",
       "why": "Gemini CLI coding agent releases",
       "ok": true,
-      "stars": 110361,
+      "stars": 110363,
       "archived": false,
       "pushed_at": "2026-12-28T00:42:32Z",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
@@ -341,7 +340,7 @@
       "lens": "modern-dev",
       "why": "GitHub Spec Kit for spec-driven development with coding agents",
       "ok": true,
-      "stars": 157402,
+      "stars": 157407,
       "archived": false,
       "pushed_at": "2026-12-24T21:53:14Z",
       "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
@@ -381,7 +380,7 @@
       "lens": "both",
       "why": "CI-friendly evals, regression tests, and red-teaming for prompts/agents/RAG",
       "ok": true,
-      "stars": 28961,
+      "stars": 28964,
       "archived": false,
       "pushed_at": "2026-12-28T15:04:33Z",
       "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
@@ -401,7 +400,7 @@
       "lens": "ai-engineer",
       "why": "Stateful graph orchestration reference (learn concepts before framework lock-in)",
       "ok": true,
-      "stars": 46925,
+      "stars": 46927,
       "archived": false,
       "pushed_at": "2026-12-28T19:02:29Z",
       "description": "Build resilient agents.",
@@ -415,13 +414,33 @@
       }
     },
     {
+      "repo": "a2ui-project/a2ui",
+      "tier": 3,
+      "category": "protocol-watch",
+      "lens": "both",
+      "why": "Rising Apache-2.0 generative UI protocol (watch alongside AG-UI and MCP Apps)",
+      "ok": true,
+      "stars": 20571,
+      "archived": false,
+      "pushed_at": "2026-12-29T00:34:19Z",
+      "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
+      "url": "https://github.com/a2ui-project/a2ui",
+      "latest_release": {
+        "tag": "cli-v0.8.0",
+        "name": "A2UI CLI v0.8.0",
+        "published_at": "2026-12-22T03:21:41Z",
+        "url": "https://github.com/a2ui-project/a2ui/releases/tag/cli-v0.8.0",
+        "is_recent": true
+      }
+    },
+    {
       "repo": "rohitg00/ai-engineering-from-scratch",
       "tier": 3,
       "category": "learning",
       "lens": "ai-engineer",
       "why": "Actively maintained first-principles AI engineering curriculum",
       "ok": true,
-      "stars": 84516,
+      "stars": 84518,
       "archived": false,
       "pushed_at": "2026-12-28T16:10:39Z",
       "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
@@ -433,20 +452,6 @@
         "url": "https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.2",
         "is_recent": true
       }
-    },
-    {
-      "repo": "mlabonne/llm-course",
-      "tier": 3,
-      "category": "learning",
-      "lens": "ai-engineer",
-      "why": "Popular LLM engineering reference (watch push recency for staleness)",
-      "ok": true,
-      "stars": 86034,
-      "archived": false,
-      "pushed_at": "2026-02-05T13:09:26Z",
-      "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
-      "url": "https://github.com/mlabonne/llm-course",
-      "release_error": "HTTP 403"
     }
   ],
   "feed_items": [
@@ -459,44 +464,60 @@
       "published_at": "2026-12-17T09:00:00+00:00"
     },
     {
-      "source": "OpenAI News",
+      "source": "Claude Blog",
       "tier": 1,
       "lens": "both",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "published_at": "2026-12-23T00:00:00+00:00"
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "published_at": "2026-12-21T00:00:00+00:00"
     },
     {
-      "source": "OpenAI News",
+      "source": "Claude Blog",
       "tier": 1,
       "lens": "both",
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "published_at": "2026-12-23T00:00:00+00:00"
+      "title": "Getting the most out of Opus 5.6",
+      "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "published_at": "2026-12-21T00:00:00+00:00"
     },
     {
-      "source": "OpenAI News",
+      "source": "Claude Blog",
       "tier": 1,
       "lens": "both",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "published_at": "2026-12-22T19:00:00+00:00"
+      "title": "Turn ideas into physical objects with Claude 3D Builds",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "published_at": "2026-12-21T00:00:00+00:00"
     },
     {
-      "source": "OpenAI News",
+      "source": "Claude Blog",
       "tier": 1,
       "lens": "both",
-      "title": "An update on OpenAI\u2019s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "published_at": "2026-12-22T12:00:00+00:00"
+      "title": "Seven security projects for defenders to start now",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "published_at": "2026-12-18T00:00:00+00:00"
     },
     {
-      "source": "OpenAI News",
+      "source": "Claude Blog",
       "tier": 1,
       "lens": "both",
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "Salesforce\u2019s Meir Amiel on why safeguards belong in architecture",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "published_at": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "source": "OpenAI Developer Blog",
+      "tier": 1,
+      "lens": "both",
+      "title": "Updates for developers building with voice",
+      "url": "https://developers.openai.com/blog/updates-audio-models",
       "published_at": "2026-12-22T00:00:00+00:00"
+    },
+    {
+      "source": "OpenAI Developer Blog",
+      "tier": 1,
+      "lens": "both",
+      "title": "Web-based agent collaboration with dots",
+      "url": "https://developers.openai.com/blog/webmcp-with-dots",
+      "published_at": "2026-12-21T00:00:00+00:00"
     },
     {
       "source": "Google Developers Blog",
@@ -604,10 +625,24 @@
       "error": null
     },
     {
-      "source": "OpenAI News",
+      "source": "Anthropic Engineering Blog",
       "tier": 1,
-      "url": "https://openai.com/news/rss.xml",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml",
+      "item_count": 0,
+      "error": null
+    },
+    {
+      "source": "Claude Blog",
+      "tier": 1,
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml",
       "item_count": 5,
+      "error": null
+    },
+    {
+      "source": "OpenAI Developer Blog",
+      "tier": 1,
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_openai_developer.xml",
+      "item_count": 2,
       "error": null
     },
     {
@@ -664,15 +699,21 @@
     "newly_archived": [],
     "new_releases": [],
     "star_deltas": {
-      "anthropics/claude-code": 2,
-      "openai/codex": 2,
-      "google-gemini/cookbook": 1,
-      "google-gemini/gemini-cli": 1,
-      "github/spec-kit": 4,
-      "langfuse/langfuse": 1,
-      "langchain-ai/langgraph": 1,
-      "rohitg00/ai-engineering-from-scratch": 2,
-      "mlabonne/llm-course": 1
+      "modelcontextprotocol/python-sdk": 2,
+      "modelcontextprotocol/typescript-sdk": -1,
+      "modelcontextprotocol/servers": 2,
+      "a2aproject/A2A": 1,
+      "anthropics/claude-cookbooks": 1,
+      "anthropics/claude-code": 3,
+      "openai/openai-agents-python": 1,
+      "openai/codex": 3,
+      "google/adk-python": 2,
+      "google-gemini/cookbook": -1,
+      "google-gemini/gemini-cli": 2,
+      "github/spec-kit": 5,
+      "promptfoo/promptfoo": 3,
+      "langchain-ai/langgraph": 2,
+      "rohitg00/ai-engineering-from-scratch": 2
     }
   }
 }

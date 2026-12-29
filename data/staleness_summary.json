@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T00:12:13.987051Z",
-  "total_issues": 2,
+  "generated_at": "2026-12-29T00:37:37.073101Z",
+  "total_issues": 1,
   "overdue_docs": [],
   "missing_frontmatter": [],
   "deprecated_hits": [],
@@ -12,14 +12,6 @@
       "deployed_version": 0,
       "status": "ACTIVE",
       "schedule": "Every day at 09:00 IST"
-    },
-    {
-      "id": "weekly-radar",
-      "file": "05-meta/automations/weekly-radar.md",
-      "version": 3,
-      "deployed_version": 0,
-      "status": "ACTIVE",
-      "schedule": "Every Sunday at 16:00 IST"
     }
   ]
 }

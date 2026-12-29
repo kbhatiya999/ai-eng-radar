@@ -1,7 +1,6 @@
-# Keyless public job board APIs (all verified HTTP 200 on 2026-12-28)
-# Gracefully skipped if an endpoint rate-limits or changes shape.
+# Keyless public job board APIs (gracefully skipped if an endpoint rate-limits or changes shape)
 
-verified_at: "2026-12-28"
+verified_at: "2026-12-29"
 
 public_apis:
   - name: Himalayas
@@ -24,3 +23,24 @@ greenhouse_boards:
     board: vercel
   - name: Razorpay
     board: razorpaysoftwareprivatelimited
+  - name: Prodigal
+    board: prodigal
+  - name: Karya
+    board: karya
+  - name: Emergence AI
+    board: emergenceai
+  - name: GitLab
+    board: gitlab
+
+# Direct company Ashby public JSON boards (https://api.ashbyhq.com/posting-api/job-board/{board})
+ashby_boards:
+  - name: OpenAI
+    board: openai
+  - name: Sarvam
+    board: sarvam
+  - name: Outmarket AI
+    board: outmarket
+  - name: Applied Intuition
+    board: applied
+  - name: Metaforms
+    board: metaforms

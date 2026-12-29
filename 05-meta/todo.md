@@ -18,13 +18,10 @@ last_reviewed: "2026-12-28"
   - Source: [`05-meta/automations/daily-pulse.md`](./automations/daily-pulse.md)
   - Schedule: **Daily at 9:00 AM IST** (`Asia/Kolkata`) · Model: `Remote · Gemini Pro`
   - Toggle **ON**, then reply `done` (or set `deployed_version: 1`).
-- [ ] **Confirm `weekly-radar` `v3` → `antigravity.google.com/remote/sidecars`**
-  - Source: [`05-meta/automations/weekly-radar.md`](./automations/weekly-radar.md) *(now runs the 3 sensor scripts directly + 1st-Sunday deep prune — no GitHub Actions needed)*
-  - Schedule: **Weekly — Every Sunday at 4:00 PM IST** (`Asia/Kolkata`) · Model: `Remote · Gemini Pro`
-  - Once confirmed running smoothly, set `deployed_version: 3`.
 
 ---
 
 ## Done / Cleared
 
+- [x] `2026-12-29` — Confirmed `weekly-radar` `v3` running live in Antigravity Web (merged PR #1 after dropping `404` `enterpret` board; refreshed live Ashby/Greenhouse/RSS telemetry).
 - [x] `2026-12-28` — Unmade redundant scaffolding: removed `.github/workflows/`, `scripts/build_weekly_brief.py`, `data/weekly_brief.md`, and `05-meta/automation-prompts.md`. One system only (**Antigravity Cloud Automations + 3 Python sensor scripts**).

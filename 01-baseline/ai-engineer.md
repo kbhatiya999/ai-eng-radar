@@ -2,7 +2,7 @@
 status: CURRENT
 category: ai-engineer-baseline
 ttl_days: 90
-last_reviewed: "2026-12-28"
+last_reviewed: "2026-12-29"
 replaces: "2023-2024 prompt-only tutorials, RAG-demo-only guides, and pre-MCP agent wrappers"
 ---
 
@@ -46,20 +46,21 @@ replaces: "2023-2024 prompt-only tutorials, RAG-demo-only guides, and pre-MCP ag
   - **Long-term memory** (facts/preferences extracted, pruned, and updated — never endlessly appended)
 
 ### Pillar 3 — The 3-Protocol Stack (Know *When* Each Applies)
-Most interview confusion collapses once you see all three cleanly:
+Most interview confusion collapses once you see all three cleanly (both MCP and A2A now sit under the Linux Foundation's Agentic AI Foundation):
 
 | Protocol | What it connects | Key mental model |
 | :--- | :--- | :--- |
-| **MCP** (Model Context Protocol) | Agent ↔ **Tools & Data** | Standardized tool/resource interface. Spec revision **`2026-07-28`** made core **stateless request/response** with **OAuth 2.0 / OIDC** auth and versioned Apps/Tasks extensions. |
+| **MCP** (Model Context Protocol) | Agent ↔ **Tools & Data** | Standardized tool/resource interface. Spec revision **`2026-07-28`** made core **stateless request/response** with **OAuth 2.0 / OIDC** auth and versioned Apps/Tasks/Skills extensions (legacy Roots/Sampling/Logging deprecated). |
 | **A2A** (Agent2Agent) | Agent ↔ **Other Agents** | Cross-framework/org delegation via **Agent Card**, **Message**, and **Task lifecycle** (`submitted → working → completed/failed`). Use when a collaborator is stateful & reasons, not just a single stateless function. |
 | **AG-UI** (Agent-User Interaction) | Agent Backend ↔ **Frontend UI** | Lightweight bi-directional event protocol syncing agent state, tool progress, streaming UI intents, and human-in-the-loop approvals. |
 
 ### Pillar 4 — Evals (The #1 Differentiator Between "Prompt Hacker" and "AI Engineer")
 - **Why hiring managers care:** Anyone can make an agent work *once*. Almost nobody can prove a prompt/model change improved quality without breaking 12 other cases.
+- **Public benchmarks don't substitute for yours:** [Trace audits (Dec 2026)](https://hamel.dev/blog/posts/benchmarks/) and [Google's harness-evolution notes](https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/) show widespread grader bugs and massive run-to-run variance (e.g., 47%–68% across 20 runs of an unchanged skill). Never rank models or changes off one-shot pass rates.
 - Learn in this order:
   1. **Error analysis first:** Read 30–50 real traces. Categorize failures before writing metrics.
   2. **Deterministic checks:** Schema valid? Correct tool called? No leaked secret? Latency/cost under budget?
-  3. **Golden dataset (20–50 cases):** Versioned in Git, run on every change via CI (e.g., `promptfoo` or plain `pytest`).
+  3. **Golden dataset (20–50 cases) + variance check:** Versioned in Git, run via CI (`promptfoo` or plain `pytest`), with repeated runs and a small sealed holdout before trusting a win.
   4. **LLM-as-a-judge (only when calibrated):** Compare judge scores against *your own* human labels first; don't blindly trust a judge prompt.
 
 ### Pillar 5 — Observability, Cost & Reliability

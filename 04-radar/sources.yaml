@@ -3,7 +3,7 @@
 # Tier 2: High-signal practitioners (real-world production lessons & evals)
 # Tier 3: Living GitHub repos (track push recency, releases, and archive events)
 
-verified_at: "2026-12-28"
+verified_at: "2026-12-29"
 
 repos:
   # --- Tier 1: Official Protocols & Specs ---
@@ -121,25 +121,33 @@ repos:
     category: orchestration
     lens: ai-engineer
     why: Stateful graph orchestration reference (learn concepts before framework lock-in)
+  - repo: a2ui-project/a2ui
+    tier: 3
+    category: protocol-watch
+    lens: both
+    why: Rising Apache-2.0 generative UI protocol (watch alongside AG-UI and MCP Apps)
   - repo: rohitg00/ai-engineering-from-scratch
     tier: 3
     category: learning
     lens: ai-engineer
     why: Actively maintained first-principles AI engineering curriculum
-  - repo: mlabonne/llm-course
-    tier: 3
-    category: learning
-    lens: ai-engineer
-    why: Popular LLM engineering reference (watch push recency for staleness)
 
 feeds:
-  # --- Tier 1: Official Blogs & Protocol News ---
+  # --- Tier 1: Official Blogs, Lab Engineering & Protocol News ---
   - name: Model Context Protocol Blog
     url: https://blog.modelcontextprotocol.io/index.xml
     tier: 1
     lens: ai-engineer
-  - name: OpenAI News
-    url: https://openai.com/news/rss.xml
+  - name: Anthropic Engineering Blog
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml
+    tier: 1
+    lens: both
+  - name: Claude Blog
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml
+    tier: 1
+    lens: both
+  - name: OpenAI Developer Blog
+    url: https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_openai_developer.xml
     tier: 1
     lens: both
   - name: Google Developers Blog
