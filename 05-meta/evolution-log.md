@@ -27,3 +27,9 @@ last_reviewed: "2026-12-28"
   1. Created `05-meta/automations/weekly-radar.md` and `05-meta/automations/monthly-prune.md` as single-source specs with `version` and `deployed_version` frontmatter.
   2. Added automatic drift check (`version > deployed_version`) to `scripts/audit_staleness.py` so pending human UI updates always show up in `data/staleness_report.md` and `README.md` metrics.
   3. Slimmed `05-meta/automation-prompts.md` to an index pointing straight to those files (zero duplication).
+
+## 2026-12-28 — v2.2: Daily + Weekly Cadence (Matching Antigravity UI Constraints)
+- **Constraint hit:** Antigravity Web Cloud Automations only support **Daily** and **Weekly** schedules (no monthly schedule option).
+- **Changes made:**
+  1. Retired `05-meta/automations/monthly-prune.md` and folded its deep prune & restructure pass into `05-meta/automations/weekly-radar.md` (`v2`, triggered automatically on the **1st Sunday** of each month, day 1–7).
+  2. Added `05-meta/automations/daily-pulse.md` (`v1`, Daily at 9:00 AM IST) — strictly **low-noise**: only surfaces fresh high-fit jobs (`>= 60`), urgent Tier-1 breaking changes/archivals, or `todo.md`/drift alerts; otherwise prints a 3-line quiet-day note.

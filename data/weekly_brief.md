@@ -1,4 +1,4 @@
-# Weekly AI Eng Radar — 2026-12-28 (W53)
+# Weekly AI Eng Radar — 2026-12-29 (W53)
 
 > **Hard cap enforced:** max 3 actions · 2 swaps · 1 ignore · 5 jobs · 1 naked drill.  
 > Spend **30 minutes** on this, then close the tab and build.

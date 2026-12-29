@@ -6,7 +6,7 @@ model: "Remote · Gemini Pro"
 schedule: "Every Sunday at 16:00 IST"
 cron: "0 16 * * 0"
 timezone: "Asia/Kolkata"
-version: 1
+version: 2
 deployed_version: 0
 status: ACTIVE
 category: automation-spec
@@ -21,11 +21,12 @@ Start by reading:
 - 05-meta/source-ledger.md
 - 05-meta/evolution-log.md
 - 05-meta/todo.md
-- 05-meta/automations/weekly-radar.md (your own source spec)
+- all files in `05-meta/automations/`
 - config/weekly-policy.json
 - 04-radar/sources.yaml and 04-radar/upstream-diff.md
 - 03-jobs/sources.yaml and 03-jobs/market-signals.md
 - data/radar_snapshot.json (check feed_stats) and data/jobs_snapshot.json (check source_stats)
+- data/staleness_report.md
 - 01-baseline/ai-engineer.md, 01-baseline/modern-dev.md, 02-swaps/stop-doing.md, 02-swaps/ignore-list.md
 
 Who you represent: A software developer upgrading out of older/vibe-coding habits into owning modern software engineering and preparing for an Applied AI Engineer role (India / Remote-Global). Plain English, honest, zero hype.
@@ -41,14 +42,20 @@ Your job each week (in order):
    - Search for and add higher-signal primary sources (especially active India/global AI product company Greenhouse/Lever/Ashby boards and rising protocol/eval repos).
    - Record EVERY source decision in 05-meta/source-ledger.md so future runs remember why.
    - If the repo's folder layout, docs, scoring weights, skill vocabulary, or scripts are holding it back, reorganize/improve them directly (update README.md map and log changes in 05-meta/evolution-log.md).
-   - If YOUR OWN automation prompt, schedule, or another file in `05-meta/automations/` needs updating: edit `05-meta/automations/<id>.md`, bump `version` by +1, leave `deployed_version` unchanged, and add a copy-paste task in `05-meta/todo.md` so the human pastes the new version into `antigravity.google.com/remote/sidecars`.
+   - If any file in `05-meta/automations/` needs updating: edit it, bump `version` by +1, leave `deployed_version` unchanged, and add a copy-paste task in `05-meta/todo.md` so the human updates `antigravity.google.com/remote/sidecars`.
 
-3. PROPOSE ONE CLEAN PR (only if real changes exist):
-   - Create branch `evolve/YYYY-MM-DD`, make edits, keep YAML frontmatter valid, run `python3 -m py_compile scripts/*.py && python3 scripts/audit_staleness.py`.
+3. FIRST-SUNDAY DEEP PRUNE (run whenever today's day-of-month is 1–7):
+   - Since Antigravity Cloud Automations only support Daily/Weekly schedules, execute the full **monthly prune & restructure** right here on the 1st Sunday of each month:
+     - Check every doc past TTL, every tracked repo inactive >180d, every job board with 0 matched yield, and every baseline claim from the last 30 days.
+     - Split bloated docs, merge overlapping files, retire dead categories, upgrade noisy filters/scripts, and audit `05-meta/automations/*.md`.
+     - Include a summary table in the PR: Area | Verdict (Keep / Rewrite / Split / Merge / Drop / Add) | Evidence & Why.
+
+4. PROPOSE ONE CLEAN PR (only if real changes exist):
+   - Create branch `evolve/YYYY-MM-DD` (or `restructure/YYYY-MM` on 1st Sunday), make edits, keep YAML frontmatter valid, run `python3 -m py_compile scripts/*.py && python3 scripts/audit_staleness.py`.
    - Commit, push, and open a PR explaining: (a) What shifted & why (with primary-source URLs), (b) What old habit/assumption this replaces, (c) Self-improvements made to sources/structure/scripts/automations.
    - Do NOT open empty/cosmetic PRs.
 
-4. DELIVER ONE STRICTLY CAPPED WEEKLY BRIEF in your final reply:
+5. DELIVER ONE STRICTLY CAPPED WEEKLY BRIEF in your final reply:
    - **To-Do for you (only if something needs your hands outside Git):** surface any `version > deployed_version` automation drift or pending item from `05-meta/todo.md` (or write "Nothing needed from you this week.")
    - Max 3 things to learn/act on this week (plain English + why it matters)
    - Max 2 "Old way / fading habit -> Do this instead" swaps

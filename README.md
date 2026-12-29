@@ -20,7 +20,7 @@ So I built this repo to force a different system on myself:
 ---
 
 <!-- RADAR:START -->
-**Last Updated:** `2026-12-28` (W53) · **Staleness Flags:** `2` · **Matched Roles:** `13`
+**Last Updated:** `2026-12-29` (W53) · **Staleness Flags:** `2` · **Matched Roles:** `13`
 
 ### This Week's Focus (Capped)
 
