@@ -59,7 +59,7 @@ You are **explicitly allowed — and expected — to reorganize this repository*
   - `config/weekly-policy.json` — evolve `skill_keywords`, `excluded_role_patterns`, or scoring weights when real JDs shift (keep `weekly_caps` tight!).
   - `scripts/` — fix broken parsers, tighten noisy filters (like creative blog posts or irrelevant regions), add better telemetry, or delete unused scripts.
   - `README.md` navigation map — update links whenever files move (preserve the author's first-person `Why I Built This` intent unless asked).
-  - `05-meta/automation-prompts.md` — propose tighter instructions when a run reveals friction.
+  - `05-meta/automations/*.md` — propose tighter instructions when a run reveals friction (bump `version`, leave `deployed_version`, add To-Do).
 
 - **Protected Invariants (do NOT bypass or delete):**
   1. **Use a branch + Pull Request** for every substantive/structural edit so human Git history protects against bad hallucinations (never force-push or delete history).

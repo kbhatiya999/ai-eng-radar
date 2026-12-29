@@ -33,3 +33,8 @@ last_reviewed: "2026-12-28"
 - **Changes made:**
   1. Retired `05-meta/automations/monthly-prune.md` and folded its deep prune & restructure pass into `05-meta/automations/weekly-radar.md` (`v2`, triggered automatically on the **1st Sunday** of each month, day 1–7).
   2. Added `05-meta/automations/daily-pulse.md` (`v1`, Daily at 9:00 AM IST) — strictly **low-noise**: only surfaces fresh high-fit jobs (`>= 60`), urgent Tier-1 breaking changes/archivals, or `todo.md`/drift alerts; otherwise prints a 3-line quiet-day note.
+
+## 2026-12-28 — v3.0: Unmake Redundant Scaffolding (Single System)
+- **Why:** Running both GitHub Actions crons and Antigravity Cloud Automations duplicated scheduling and risked merge conflicts on `main`. `build_weekly_brief.py` and `automation-prompts.md` were redundant once Gemini Pro + `05-meta/automations/*.md` owned the full loop.
+- **Removed:** `.github/workflows/`, `scripts/build_weekly_brief.py`, `data/weekly_brief.md`, `05-meta/automation-prompts.md`.
+- **Kept:** 3 focused deterministic sensor scripts (`fetch_radar.py`, `fetch_jobs.py`, `audit_staleness.py`) invoked directly by `weekly-radar.md` (`v3`) and `daily-pulse.md` (`v1`).
